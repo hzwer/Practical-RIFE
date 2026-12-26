@@ -42,6 +42,9 @@ the linked results metadata.
 | 4.22 lite | Vimeo 448×256 | 64 | 0.017609 | 230.7 |
 | 4.22 lite | Vimeo7 im1/im7→im4 | 64 | 0.003419 | 224.3 |
 | 4.22 lite | ATD community 960×540 | 64 | 0.040134 | 1072.2 |
+| 4.20 standard | Vimeo 448×256 | 64 | 0.015637 | 307.6 |
+| 4.20 standard | Vimeo7 im1/im7→im4 | 64 | 0.003493 | 296.0 |
+| 4.20 standard | ATD community 960×540 | 64 | 0.038926 | 1248.0 |
 | 4.18 standard | Vimeo 448×256 | 64 | 0.015085 | 302.4 |
 | 4.18 standard | Vimeo7 im1/im7→im4 | 64 | 0.003274 | 297.6 |
 | 4.18 standard | ATD community 960×540 | 64 | 0.038669 | 1223.2 |
@@ -63,6 +66,9 @@ the linked results metadata.
 | 4.14 lite | Vimeo 448×256 | 64 | 0.018500 | 260.0 |
 | 4.14 lite | Vimeo7 im1/im7→im4 | 64 | 0.003707 | 261.5 |
 | 4.14 lite | ATD community 960×540 | 64 | 0.044785 | 1197.2 |
+| 4.9.2 standard | Vimeo 448×256 | 64 | 0.018970 | 229.5 |
+| 4.9.2 standard | Vimeo7 im1/im7→im4 | 64 | 0.003636 | 241.4 |
+| 4.9.2 standard | ATD community 960×540 | 64 | 0.045823 | 1045.8 |
 
 Per-domain latency depends on the CPU worker. These timings replace the
 initial measurements from separate workers. Overall three-domain means
@@ -99,6 +105,7 @@ Sources:
 - [Author's 4.26 archive](https://huggingface.co/hzwer/RIFE/tree/01fdc7e97404120c243c3ea7b427046e5dc7643e).
 - [4.25 public weight mirror](https://huggingface.co/Upsampler/rife-4-25/tree/f0fcc3b4c1d3a536baef3b496a235b7128a497c6);
   its card states the official weights are mirrored unchanged.
+- [4.9.2 public archive mirror](https://huggingface.co/Bash2X/RIFE-Models/tree/feaf6d11238b4a1e9f015a5d18c18df152affd20);the archive's own wrapper and inference weights are used.
 - [Community PyTorch network sources](https://github.com/HolyWu/vs-rife/tree/3488617283db7c428a83ba4a19382285da698b6a/vsrife);the 4.25 standard checkpoint is byte-identical to the existing mirror and a three-case control matches FP32 outputs exactly. Other versions require matching inference weights.
 
 

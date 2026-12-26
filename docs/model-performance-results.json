@@ -283,9 +283,58 @@
     },
     {
       "model": "4.20 standard",
-      "domains": {},
-      "mean_LPIPS": null,
-      "mean_latency_ms": null
+      "domains": {
+        "vimeo": {
+          "cases": 64,
+          "LPIPS": 0.015637108546798117,
+          "mean_latency_ms": 307.61452330625616,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
+          "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.20/scale1.0"
+        },
+        "vimeo7": {
+          "cases": 64,
+          "LPIPS": 0.003492963628801249,
+          "mean_latency_ms": 296.0376671690028,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
+          "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.20/scale1.0"
+        },
+        "atd": {
+          "cases": 64,
+          "LPIPS": 0.03892559372616233,
+          "mean_latency_ms": 1247.9689415195026,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
+          "source_group": "runs/rife-model64/vimeo7-v1/atd/4.20/scale1.0"
+        }
+      },
+      "mean_LPIPS": 0.019351888633920566,
+      "mean_latency_ms": 617.2070439982539
     },
     {
       "model": "4.18 standard",
@@ -674,9 +723,58 @@
     },
     {
       "model": "4.9.2 standard",
-      "domains": {},
-      "mean_LPIPS": null,
-      "mean_latency_ms": null
+      "domains": {
+        "vimeo": {
+          "cases": 64,
+          "LPIPS": 0.01897041495612939,
+          "mean_latency_ms": 229.4818384689279,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
+          "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.9.2/scale1.0"
+        },
+        "vimeo7": {
+          "cases": 64,
+          "LPIPS": 0.003636444782124215,
+          "mean_latency_ms": 241.4342509873677,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
+          "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.9.2/scale1.0"
+        },
+        "atd": {
+          "cases": 64,
+          "LPIPS": 0.04582322190981358,
+          "mean_latency_ms": 1045.8317512529902,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
+          "source_group": "runs/rife-model64/vimeo7-v1/atd/4.9.2/scale1.0"
+        }
+      },
+      "mean_LPIPS": 0.022810027216022394,
+      "mean_latency_ms": 505.5826135697619
     },
     {
       "model": "4.3 standard",
