@@ -27,8 +27,9 @@ the linked results metadata.
 
 | Model | Domain | Cases | Mean LPIPS ↓ | Mean CPU latency (ms) |
 |---|---|---:|---:|---:|
-| 4.26 standard | Vimeo 448×256 | 64 | 0.016732 | 247.7 |
-| 4.26 standard | ATD community 960×540 | 64 | 0.041108 | 1193.8 |
+| 4.26 standard | Vimeo 448×256 | 64 | 0.016732 | 274.1 |
+| 4.26 standard | Vimeo7 im1/im7→im4 | 64 | 0.004216 | 260.1 |
+| 4.26 standard | ATD community 960×540 | 64 | 0.041108 | 1289.0 |
 | 4.25 standard | Vimeo 448×256 | 64 | 0.016817 | 249.5 |
 | 4.25 standard | ATD community 960×540 | 64 | 0.041482 | 1214.2 |
 
@@ -50,7 +51,9 @@ remain pending until all three groups have 64 measurements.
 Vimeo uses 64 existing validation triplets, native 448×256, im1/im3→im2.
 ATD uses 64 existing community-mirror triplets, native 960×540; equivalence to the
 official test set is unverified. Vimeo7 uses actual seven-frame sequences from a pinned community archive,
-with im1/im7→im4 at native 448×256. Equivalence to the official split is unverified.
+with im1/im7→im4 at native 448×256. The first64 complete sequences in
+`00001.tar` form the fixed subset. Vimeo triplets and Vimeo7 use different fixed
+selections. Equivalence to the official split is unverified.
 These are simple model comparisons, not 64 independent-video benchmarks.
 
 The predictor uses original A/B endpoints, t=0.5, no TTA and current script

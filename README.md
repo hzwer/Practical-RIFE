@@ -27,7 +27,7 @@ domains are complete. Current settings: **scale=1, FP32, CPU, four threads**.
 
 | Model / download | Vimeo LPIPS (64) ↓ | Vimeo7 LPIPS (64) ↓ | ATD LPIPS (64) ↓ | Mean LPIPS ↓ | Mean latency (ms) ↓ |
 |---|---:|---:|---:|---:|---:|
-| 4.26 standard<br>[Google Drive](https://drive.google.com/file/d/1gViYvvQrtETBgU1w8axZSsr7YUuw31uy/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1EZsG3IFO8C1e2uRVb_Npgg?pwd=smw8) | 0.016732 | Pending | 0.041108 | Pending | Pending |
+| 4.26 standard<br>[Google Drive](https://drive.google.com/file/d/1gViYvvQrtETBgU1w8axZSsr7YUuw31uy/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1EZsG3IFO8C1e2uRVb_Npgg?pwd=smw8) | 0.016732 | 0.004216 | 0.041108 | 0.020685 | 607.7 |
 | 4.25 standard<br>[Google Drive](https://drive.google.com/file/d/1ZKjcbmt1hypiFprJPIKW0Tt0lr_2i7bg/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1rpUX5uawusz2uwEdXtjRbw?pwd=mo6k) | 0.016817 | Pending | 0.041482 | Pending | Pending |
 | 4.25 lite<br>[Google Drive](https://drive.google.com/file/d/1zlKblGuKNatulJNFf5jdB-emp9AqGK05/view?usp=share_link) | Pending | Pending | Pending | Pending | Pending |
 | 4.22 standard<br>[Google Drive](https://drive.google.com/file/d/1qh2DSA9a1eZUTtZG9U9RQKO7N7OaUJ0_/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1EA5BIHqOu35Rj4meg00G4g?pwd=hwym) | Pending | Pending | Pending | Pending | Pending |
