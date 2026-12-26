@@ -1,0 +1,36 @@
+{
+  "minimum_cases_per_domain": 64,
+  "domains": [
+    "native1080p",
+    "native4K",
+    "ATDcommunity960x540"
+  ],
+  "models_initial": [
+    "4.26standard",
+    "4.25standard",
+    "4.25lite"
+  ],
+  "settings": {
+    "scales": "1080p/ATD1;4K1and.5separate",
+    "precision": "FP32initial",
+    "device": "CPUcomputeinitial;GPUtimingsseparateifavailable",
+    "timestep": 0.5
+  },
+  "measurements": {
+    "LPIPS": "AlexNetv0.1 native RGBuint8 round/clamp [-1,1];noresize",
+    "latency": "model-forward walltime;2warmupcalls then1timedforwardpercase;median/P95/mean;metricexcluded",
+    "record": [
+      "device",
+      "threads",
+      "precision",
+      "resolution",
+      "scale",
+      "casecount",
+      "percaseLPIPS",
+      "percaseforward_ms"
+    ],
+    "coldstartup": "separate"
+  },
+  "selection": "fixed64distincttripletsperdomain;reuseallmodels;scale/repetitiondoesnotaddcases",
+  "scope": "simplemodelcomparison; no additionalendtoendtestsuite/source-stratification;ATDcommunitynotclaimedofficial"
+}
