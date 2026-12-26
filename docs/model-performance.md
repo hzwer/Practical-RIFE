@@ -36,6 +36,15 @@ the linked results metadata.
 | 4.25 lite | Vimeo 448×256 | 64 | 0.020057 | 246.7 |
 | 4.25 lite | Vimeo7 im1/im7→im4 | 64 | 0.004510 | 245.7 |
 | 4.25 lite | ATD community 960×540 | 64 | 0.045074 | 1134.7 |
+| 4.22 standard | Vimeo 448×256 | 64 | 0.016182 | 318.3 |
+| 4.22 standard | Vimeo7 im1/im7→im4 | 64 | 0.003604 | 322.5 |
+| 4.22 standard | ATD community 960×540 | 64 | 0.041444 | 1502.2 |
+| 4.22 lite | Vimeo 448×256 | 64 | 0.017609 | 230.7 |
+| 4.22 lite | Vimeo7 im1/im7→im4 | 64 | 0.003419 | 224.3 |
+| 4.22 lite | ATD community 960×540 | 64 | 0.040134 | 1072.2 |
+| 4.18 standard | Vimeo 448×256 | 64 | 0.015085 | 302.4 |
+| 4.18 standard | Vimeo7 im1/im7→im4 | 64 | 0.003274 | 297.6 |
+| 4.18 standard | ATD community 960×540 | 64 | 0.038669 | 1223.2 |
 
 Per-domain latency depends on the CPU worker. These timings replace the
 initial measurements from separate workers. Overall three-domain means
@@ -93,7 +102,9 @@ cached so the same command can continue after an interruption.
 Default settings match the table: scale 1, FP32, CPU with four threads, t=0.5 and two warmup
 calls. `summary.json` contains the three LPIPS scores, their arithmetic mean and
 mean model forward latency. Hardware changes latency; CPU/GPU/library changes
-can also produce small numerical differences. The Vimeo7 reference batch and fresh reproduction workflow are being verified.
+can also produce small numerical differences. The existing-environment one-command run completed192 cases and reproduced
+all three4.26 LPIPS domain means exactly. Fresh installation and automatic input
+preparation are still being verified.
 
 Requirements: Python 3.10 or 3.11 with venv and a compute machine with 8 GB RAM for
 the full Vimeo/Vimeo7/ATD run. First setup includes dependency and input downloads; subsequent runs reuse
