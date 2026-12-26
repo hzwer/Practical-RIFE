@@ -42,6 +42,9 @@ the linked results metadata.
 | 4.22 lite | Vimeo 448×256 | 64 | 0.017609 | 230.7 |
 | 4.22 lite | Vimeo7 im1/im7→im4 | 64 | 0.003419 | 224.3 |
 | 4.22 lite | ATD community 960×540 | 64 | 0.040134 | 1072.2 |
+| 4.21 standard | Vimeo 448×256 | 64 | 0.015274 | 338.2 |
+| 4.21 standard | Vimeo7 im1/im7→im4 | 64 | 0.003420 | 331.0 |
+| 4.21 standard | ATD community 960×540 | 64 | 0.038567 | 1539.1 |
 | 4.20 standard | Vimeo 448×256 | 64 | 0.015637 | 307.6 |
 | 4.20 standard | Vimeo7 im1/im7→im4 | 64 | 0.003493 | 296.0 |
 | 4.20 standard | ATD community 960×540 | 64 | 0.038926 | 1248.0 |
