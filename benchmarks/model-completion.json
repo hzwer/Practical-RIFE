@@ -1,0 +1,49 @@
+{
+  "completed_model_rows": 16,
+  "catalog_rows": 18,
+  "cases_per_domain": 64,
+  "domains": [
+    "vimeo",
+    "vimeo7",
+    "atd"
+  ],
+  "completed_case_measurements": 3072,
+  "completed_models": [
+    "4.26 standard",
+    "4.25 standard",
+    "4.25 lite",
+    "4.22 standard",
+    "4.22 lite",
+    "4.21 standard",
+    "4.20 standard",
+    "4.18 standard",
+    "4.17 standard",
+    "4.17 lite",
+    "4.15 standard",
+    "4.15 lite",
+    "4.14 standard",
+    "4.14 lite",
+    "4.9.2 standard",
+    "4.3 standard"
+  ],
+  "pending_models": [
+    "3.8 standard",
+    "3.1 standard"
+  ],
+  "pending_archive_inputs": [
+    {
+      "model": "3.8",
+      "file": "RIFE_trained_model_v3.8.zip",
+      "listed_bytes": 11320498
+    },
+    {
+      "model": "3.1",
+      "file": "RIFE_trained_model_v3.1.zip",
+      "listed_bytes": 65348654
+    }
+  ],
+  "input_block": "GoogleDrive connection timeouts;Baidu public share password/file listing succeeded but ZIP download was not obtained via ordinary anonymous access.",
+  "original_download_links_preserved": 31,
+  "reproduce426": "fresh environment,automatic model/allinputs and192 evaluations passed;576RGBimages exact;maxdomainLPIPSdifference6.4e-8",
+  "published": false
+}

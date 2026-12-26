@@ -10,7 +10,9 @@ warmed model inference times; with 64 cases per domain this also equals the mean
 of the three domain latency means. Overall fields remain pending until all
 three groups are complete. Sixteen model rows are complete;3.8 and3.1 remain
 pending because their linked Google Drive archives timed out and the Baidu
-public-share verification did not complete. Their original download links are retained.
+public-share password/file-list access succeeded but anonymous downloads did
+not return either ZIP (direct-link HTTP403 and browser download/verification
+failures). Both archive inputs are still required. Their original download links are retained.
 
 Latency excludes weight loading, input decode/preparation, LPIPS and PNG writing.
 Discard two warmup calls, then measure one forward per case. Only means are

@@ -16,6 +16,40 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "practical-rife-4.26",
+            "checkpoint": "cache/rife_references/practical426/RIFEv4.26_0921/flownet.pkl",
+            "checkpoint_sha256": "45c7f74156704769dc9f85cfcaf8552e1e926f9399dcfa3a553dee88fac6f53f",
+            "state_keys": 198,
+            "strict_state_match": true,
+            "parameters": 6139325,
+            "code_sha256": {
+              "cache/rife_references/practical426/RIFEv4.26_0921/IFNet_HDv3.py": "655b4c772b037967b86c2dd31c8fa3b5323b79dd9a0e0088708d89149bbc8a32",
+              "cache/rife_references/practical426/RIFEv4.26_0921/IFNet_HDv3_complete_state.py": "54c4ed06aa1fe09098df5f1e066254a981c5ccae952681798f2bfba8eaa02a00",
+              "cache/rife_references/source/model/warplayer.py": "eed94da2f2e8056fa0ceabed88b87fedf25ec849494991a956b9f2cbad33632c"
+            },
+            "state_restoration": "instantiate archived commented teacher/caltime definitions; inference forward unchanged; no tensors dropped",
+            "unused_caltime_shape_restoration": {
+              "module": "caltime.0",
+              "archived_commented_shape": [
+                8,
+                25,
+                3,
+                3
+              ],
+              "checkpoint_shape": [
+                32,
+                17,
+                3,
+                3
+              ],
+              "executed_during_inference": false
+            },
+            "inference_parameters": 5664776
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.26/scale1.0"
         },
@@ -32,6 +66,40 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "practical-rife-4.26",
+            "checkpoint": "cache/rife_references/practical426/RIFEv4.26_0921/flownet.pkl",
+            "checkpoint_sha256": "45c7f74156704769dc9f85cfcaf8552e1e926f9399dcfa3a553dee88fac6f53f",
+            "state_keys": 198,
+            "strict_state_match": true,
+            "parameters": 6139325,
+            "code_sha256": {
+              "cache/rife_references/practical426/RIFEv4.26_0921/IFNet_HDv3.py": "655b4c772b037967b86c2dd31c8fa3b5323b79dd9a0e0088708d89149bbc8a32",
+              "cache/rife_references/practical426/RIFEv4.26_0921/IFNet_HDv3_complete_state.py": "54c4ed06aa1fe09098df5f1e066254a981c5ccae952681798f2bfba8eaa02a00",
+              "cache/rife_references/source/model/warplayer.py": "eed94da2f2e8056fa0ceabed88b87fedf25ec849494991a956b9f2cbad33632c"
+            },
+            "state_restoration": "instantiate archived commented teacher/caltime definitions; inference forward unchanged; no tensors dropped",
+            "unused_caltime_shape_restoration": {
+              "module": "caltime.0",
+              "archived_commented_shape": [
+                8,
+                25,
+                3,
+                3
+              ],
+              "checkpoint_shape": [
+                32,
+                17,
+                3,
+                3
+              ],
+              "executed_during_inference": false
+            },
+            "inference_parameters": 5664776
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.26/scale1.0"
         },
@@ -48,6 +116,40 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "practical-rife-4.26",
+            "checkpoint": "cache/rife_references/practical426/RIFEv4.26_0921/flownet.pkl",
+            "checkpoint_sha256": "45c7f74156704769dc9f85cfcaf8552e1e926f9399dcfa3a553dee88fac6f53f",
+            "state_keys": 198,
+            "strict_state_match": true,
+            "parameters": 6139325,
+            "code_sha256": {
+              "cache/rife_references/practical426/RIFEv4.26_0921/IFNet_HDv3.py": "655b4c772b037967b86c2dd31c8fa3b5323b79dd9a0e0088708d89149bbc8a32",
+              "cache/rife_references/practical426/RIFEv4.26_0921/IFNet_HDv3_complete_state.py": "54c4ed06aa1fe09098df5f1e066254a981c5ccae952681798f2bfba8eaa02a00",
+              "cache/rife_references/source/model/warplayer.py": "eed94da2f2e8056fa0ceabed88b87fedf25ec849494991a956b9f2cbad33632c"
+            },
+            "state_restoration": "instantiate archived commented teacher/caltime definitions; inference forward unchanged; no tensors dropped",
+            "unused_caltime_shape_restoration": {
+              "module": "caltime.0",
+              "archived_commented_shape": [
+                8,
+                25,
+                3,
+                3
+              ],
+              "checkpoint_shape": [
+                32,
+                17,
+                3,
+                3
+              ],
+              "executed_during_inference": false
+            },
+            "inference_parameters": 5664776
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.26/scale1.0"
         }
@@ -71,6 +173,56 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.25",
+            "checkpoint_sha256": "6615790efd627772917205db291f51cd392528a157ecbb2ecaeec3bff8eb6de2",
+            "wrapper_sha256": "42c5c38001af095208b6605e78225764475ad88495bc03f2eb7abc88a544b1f8",
+            "unexpected_unused_keys": [
+              "teacher.conv0.0.0.weight",
+              "teacher.conv0.0.0.bias",
+              "teacher.conv0.1.0.weight",
+              "teacher.conv0.1.0.bias",
+              "teacher.convblock.0.beta",
+              "teacher.convblock.0.conv.weight",
+              "teacher.convblock.0.conv.bias",
+              "teacher.convblock.1.beta",
+              "teacher.convblock.1.conv.weight",
+              "teacher.convblock.1.conv.bias",
+              "teacher.convblock.2.beta",
+              "teacher.convblock.2.conv.weight",
+              "teacher.convblock.2.conv.bias",
+              "teacher.convblock.3.beta",
+              "teacher.convblock.3.conv.weight",
+              "teacher.convblock.3.conv.bias",
+              "teacher.convblock.4.beta",
+              "teacher.convblock.4.conv.weight",
+              "teacher.convblock.4.conv.bias",
+              "teacher.convblock.5.beta",
+              "teacher.convblock.5.conv.weight",
+              "teacher.convblock.5.conv.bias",
+              "teacher.convblock.6.beta",
+              "teacher.convblock.6.conv.weight",
+              "teacher.convblock.6.conv.bias",
+              "teacher.convblock.7.beta",
+              "teacher.convblock.7.conv.weight",
+              "teacher.convblock.7.conv.bias",
+              "teacher.lastconv.0.weight",
+              "teacher.lastconv.0.bias",
+              "caltime.0.weight",
+              "caltime.0.bias",
+              "caltime.2.weight",
+              "caltime.2.bias",
+              "caltime.4.weight",
+              "caltime.4.bias",
+              "caltime.6.weight",
+              "caltime.6.bias",
+              "caltime.8.weight",
+              "caltime.8.bias"
+            ]
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.25/scale1.0"
         },
@@ -87,6 +239,56 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.25",
+            "checkpoint_sha256": "6615790efd627772917205db291f51cd392528a157ecbb2ecaeec3bff8eb6de2",
+            "wrapper_sha256": "42c5c38001af095208b6605e78225764475ad88495bc03f2eb7abc88a544b1f8",
+            "unexpected_unused_keys": [
+              "teacher.conv0.0.0.weight",
+              "teacher.conv0.0.0.bias",
+              "teacher.conv0.1.0.weight",
+              "teacher.conv0.1.0.bias",
+              "teacher.convblock.0.beta",
+              "teacher.convblock.0.conv.weight",
+              "teacher.convblock.0.conv.bias",
+              "teacher.convblock.1.beta",
+              "teacher.convblock.1.conv.weight",
+              "teacher.convblock.1.conv.bias",
+              "teacher.convblock.2.beta",
+              "teacher.convblock.2.conv.weight",
+              "teacher.convblock.2.conv.bias",
+              "teacher.convblock.3.beta",
+              "teacher.convblock.3.conv.weight",
+              "teacher.convblock.3.conv.bias",
+              "teacher.convblock.4.beta",
+              "teacher.convblock.4.conv.weight",
+              "teacher.convblock.4.conv.bias",
+              "teacher.convblock.5.beta",
+              "teacher.convblock.5.conv.weight",
+              "teacher.convblock.5.conv.bias",
+              "teacher.convblock.6.beta",
+              "teacher.convblock.6.conv.weight",
+              "teacher.convblock.6.conv.bias",
+              "teacher.convblock.7.beta",
+              "teacher.convblock.7.conv.weight",
+              "teacher.convblock.7.conv.bias",
+              "teacher.lastconv.0.weight",
+              "teacher.lastconv.0.bias",
+              "caltime.0.weight",
+              "caltime.0.bias",
+              "caltime.2.weight",
+              "caltime.2.bias",
+              "caltime.4.weight",
+              "caltime.4.bias",
+              "caltime.6.weight",
+              "caltime.6.bias",
+              "caltime.8.weight",
+              "caltime.8.bias"
+            ]
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.25/scale1.0"
         },
@@ -103,6 +305,56 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.25",
+            "checkpoint_sha256": "6615790efd627772917205db291f51cd392528a157ecbb2ecaeec3bff8eb6de2",
+            "wrapper_sha256": "42c5c38001af095208b6605e78225764475ad88495bc03f2eb7abc88a544b1f8",
+            "unexpected_unused_keys": [
+              "teacher.conv0.0.0.weight",
+              "teacher.conv0.0.0.bias",
+              "teacher.conv0.1.0.weight",
+              "teacher.conv0.1.0.bias",
+              "teacher.convblock.0.beta",
+              "teacher.convblock.0.conv.weight",
+              "teacher.convblock.0.conv.bias",
+              "teacher.convblock.1.beta",
+              "teacher.convblock.1.conv.weight",
+              "teacher.convblock.1.conv.bias",
+              "teacher.convblock.2.beta",
+              "teacher.convblock.2.conv.weight",
+              "teacher.convblock.2.conv.bias",
+              "teacher.convblock.3.beta",
+              "teacher.convblock.3.conv.weight",
+              "teacher.convblock.3.conv.bias",
+              "teacher.convblock.4.beta",
+              "teacher.convblock.4.conv.weight",
+              "teacher.convblock.4.conv.bias",
+              "teacher.convblock.5.beta",
+              "teacher.convblock.5.conv.weight",
+              "teacher.convblock.5.conv.bias",
+              "teacher.convblock.6.beta",
+              "teacher.convblock.6.conv.weight",
+              "teacher.convblock.6.conv.bias",
+              "teacher.convblock.7.beta",
+              "teacher.convblock.7.conv.weight",
+              "teacher.convblock.7.conv.bias",
+              "teacher.lastconv.0.weight",
+              "teacher.lastconv.0.bias",
+              "caltime.0.weight",
+              "caltime.0.bias",
+              "caltime.2.weight",
+              "caltime.2.bias",
+              "caltime.4.weight",
+              "caltime.4.bias",
+              "caltime.6.weight",
+              "caltime.6.bias",
+              "caltime.8.weight",
+              "caltime.8.bias"
+            ]
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.25/scale1.0"
         }
@@ -126,6 +378,25 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.25lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "81cdba223fe72a120130cc8552e5d2ecac824259d406f0c15323b3decf96b8b1",
+            "network_sha256": "ed017cc4dca920050f1a24a7efbf42eaf3c9647cc0094aacdf52e64c7b1be77e",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              32.0,
+              16.0,
+              8.0,
+              4.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.25lite/scale1.0"
         },
@@ -142,6 +413,25 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.25lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "81cdba223fe72a120130cc8552e5d2ecac824259d406f0c15323b3decf96b8b1",
+            "network_sha256": "ed017cc4dca920050f1a24a7efbf42eaf3c9647cc0094aacdf52e64c7b1be77e",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              32.0,
+              16.0,
+              8.0,
+              4.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.25lite/scale1.0"
         },
@@ -158,6 +448,25 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.25lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "81cdba223fe72a120130cc8552e5d2ecac824259d406f0c15323b3decf96b8b1",
+            "network_sha256": "ed017cc4dca920050f1a24a7efbf42eaf3c9647cc0094aacdf52e64c7b1be77e",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              32.0,
+              16.0,
+              8.0,
+              4.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.25lite/scale1.0"
         }
@@ -181,6 +490,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.22",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "549df85a6e5b55c4488864b21d4c9b35f415070bbb62c22c3cb6bf788c3d4af5",
+            "network_sha256": "35ae97e4a1617b90b4adeaa1f9ba6212e6fb40c10cfc71ae542bb867ad732807",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.22/scale1.0"
         },
@@ -197,6 +524,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.22",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "549df85a6e5b55c4488864b21d4c9b35f415070bbb62c22c3cb6bf788c3d4af5",
+            "network_sha256": "35ae97e4a1617b90b4adeaa1f9ba6212e6fb40c10cfc71ae542bb867ad732807",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.22/scale1.0"
         },
@@ -213,6 +558,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.22",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "549df85a6e5b55c4488864b21d4c9b35f415070bbb62c22c3cb6bf788c3d4af5",
+            "network_sha256": "35ae97e4a1617b90b4adeaa1f9ba6212e6fb40c10cfc71ae542bb867ad732807",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.22/scale1.0"
         }
@@ -236,6 +599,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.22lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "8f6fb9105ba9e946762ee7190acbca3ca1cf14193eb81ca0955d492fb8558692",
+            "network_sha256": "64067a86ef357e635e840534318afdae7ada32a9994b5ec541d3992f6c89bdba",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.22lite/scale1.0"
         },
@@ -252,6 +633,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.22lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "8f6fb9105ba9e946762ee7190acbca3ca1cf14193eb81ca0955d492fb8558692",
+            "network_sha256": "64067a86ef357e635e840534318afdae7ada32a9994b5ec541d3992f6c89bdba",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.22lite/scale1.0"
         },
@@ -268,6 +667,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.22lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "8f6fb9105ba9e946762ee7190acbca3ca1cf14193eb81ca0955d492fb8558692",
+            "network_sha256": "64067a86ef357e635e840534318afdae7ada32a9994b5ec541d3992f6c89bdba",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.22lite/scale1.0"
         }
@@ -291,6 +708,67 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.21",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "56d90eabc24d9f394594a184ebff1becbcb9424ea60581d80444f87e0da7770c",
+            "network_sha256": "03def6dd07799f657e135b02c3fb7faa63b0349c74f496203028f4e0aa2b5080",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "unused_checkpoint_keys": [
+              "teacher.conv0.0.0.weight",
+              "teacher.conv0.0.0.bias",
+              "teacher.conv0.1.0.weight",
+              "teacher.conv0.1.0.bias",
+              "teacher.convblock.0.beta",
+              "teacher.convblock.0.conv.weight",
+              "teacher.convblock.0.conv.bias",
+              "teacher.convblock.1.beta",
+              "teacher.convblock.1.conv.weight",
+              "teacher.convblock.1.conv.bias",
+              "teacher.convblock.2.beta",
+              "teacher.convblock.2.conv.weight",
+              "teacher.convblock.2.conv.bias",
+              "teacher.convblock.3.beta",
+              "teacher.convblock.3.conv.weight",
+              "teacher.convblock.3.conv.bias",
+              "teacher.convblock.4.beta",
+              "teacher.convblock.4.conv.weight",
+              "teacher.convblock.4.conv.bias",
+              "teacher.convblock.5.beta",
+              "teacher.convblock.5.conv.weight",
+              "teacher.convblock.5.conv.bias",
+              "teacher.convblock.6.beta",
+              "teacher.convblock.6.conv.weight",
+              "teacher.convblock.6.conv.bias",
+              "teacher.convblock.7.beta",
+              "teacher.convblock.7.conv.weight",
+              "teacher.convblock.7.conv.bias",
+              "teacher.lastconv.0.weight",
+              "teacher.lastconv.0.bias",
+              "caltime.0.weight",
+              "caltime.0.bias",
+              "caltime.2.weight",
+              "caltime.2.bias",
+              "caltime.4.weight",
+              "caltime.4.bias",
+              "caltime.6.weight",
+              "caltime.6.bias",
+              "caltime.8.weight",
+              "caltime.8.bias"
+            ],
+            "unused_scope": "only modules absent from pinned upstream inference graph;all inference parameters matched",
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.21/scale1.0"
         },
@@ -307,6 +785,67 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.21",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "56d90eabc24d9f394594a184ebff1becbcb9424ea60581d80444f87e0da7770c",
+            "network_sha256": "03def6dd07799f657e135b02c3fb7faa63b0349c74f496203028f4e0aa2b5080",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "unused_checkpoint_keys": [
+              "teacher.conv0.0.0.weight",
+              "teacher.conv0.0.0.bias",
+              "teacher.conv0.1.0.weight",
+              "teacher.conv0.1.0.bias",
+              "teacher.convblock.0.beta",
+              "teacher.convblock.0.conv.weight",
+              "teacher.convblock.0.conv.bias",
+              "teacher.convblock.1.beta",
+              "teacher.convblock.1.conv.weight",
+              "teacher.convblock.1.conv.bias",
+              "teacher.convblock.2.beta",
+              "teacher.convblock.2.conv.weight",
+              "teacher.convblock.2.conv.bias",
+              "teacher.convblock.3.beta",
+              "teacher.convblock.3.conv.weight",
+              "teacher.convblock.3.conv.bias",
+              "teacher.convblock.4.beta",
+              "teacher.convblock.4.conv.weight",
+              "teacher.convblock.4.conv.bias",
+              "teacher.convblock.5.beta",
+              "teacher.convblock.5.conv.weight",
+              "teacher.convblock.5.conv.bias",
+              "teacher.convblock.6.beta",
+              "teacher.convblock.6.conv.weight",
+              "teacher.convblock.6.conv.bias",
+              "teacher.convblock.7.beta",
+              "teacher.convblock.7.conv.weight",
+              "teacher.convblock.7.conv.bias",
+              "teacher.lastconv.0.weight",
+              "teacher.lastconv.0.bias",
+              "caltime.0.weight",
+              "caltime.0.bias",
+              "caltime.2.weight",
+              "caltime.2.bias",
+              "caltime.4.weight",
+              "caltime.4.bias",
+              "caltime.6.weight",
+              "caltime.6.bias",
+              "caltime.8.weight",
+              "caltime.8.bias"
+            ],
+            "unused_scope": "only modules absent from pinned upstream inference graph;all inference parameters matched",
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.21/scale1.0"
         },
@@ -323,6 +862,67 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.21",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "56d90eabc24d9f394594a184ebff1becbcb9424ea60581d80444f87e0da7770c",
+            "network_sha256": "03def6dd07799f657e135b02c3fb7faa63b0349c74f496203028f4e0aa2b5080",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "unused_checkpoint_keys": [
+              "teacher.conv0.0.0.weight",
+              "teacher.conv0.0.0.bias",
+              "teacher.conv0.1.0.weight",
+              "teacher.conv0.1.0.bias",
+              "teacher.convblock.0.beta",
+              "teacher.convblock.0.conv.weight",
+              "teacher.convblock.0.conv.bias",
+              "teacher.convblock.1.beta",
+              "teacher.convblock.1.conv.weight",
+              "teacher.convblock.1.conv.bias",
+              "teacher.convblock.2.beta",
+              "teacher.convblock.2.conv.weight",
+              "teacher.convblock.2.conv.bias",
+              "teacher.convblock.3.beta",
+              "teacher.convblock.3.conv.weight",
+              "teacher.convblock.3.conv.bias",
+              "teacher.convblock.4.beta",
+              "teacher.convblock.4.conv.weight",
+              "teacher.convblock.4.conv.bias",
+              "teacher.convblock.5.beta",
+              "teacher.convblock.5.conv.weight",
+              "teacher.convblock.5.conv.bias",
+              "teacher.convblock.6.beta",
+              "teacher.convblock.6.conv.weight",
+              "teacher.convblock.6.conv.bias",
+              "teacher.convblock.7.beta",
+              "teacher.convblock.7.conv.weight",
+              "teacher.convblock.7.conv.bias",
+              "teacher.lastconv.0.weight",
+              "teacher.lastconv.0.bias",
+              "caltime.0.weight",
+              "caltime.0.bias",
+              "caltime.2.weight",
+              "caltime.2.bias",
+              "caltime.4.weight",
+              "caltime.4.bias",
+              "caltime.6.weight",
+              "caltime.6.bias",
+              "caltime.8.weight",
+              "caltime.8.bias"
+            ],
+            "unused_scope": "only modules absent from pinned upstream inference graph;all inference parameters matched",
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.21/scale1.0"
         }
@@ -346,6 +946,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.20",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "f46e2a8b1794ec80c5ce84e6c6359ffa2d15f5ce6bd2b8f484252ff6ffba8e7e",
+            "network_sha256": "0c359782a27c408b41a96f8af34b1b86b7f33b04af2a9dc6ae09a8e5da02af55",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.20/scale1.0"
         },
@@ -362,6 +980,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.20",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "f46e2a8b1794ec80c5ce84e6c6359ffa2d15f5ce6bd2b8f484252ff6ffba8e7e",
+            "network_sha256": "0c359782a27c408b41a96f8af34b1b86b7f33b04af2a9dc6ae09a8e5da02af55",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.20/scale1.0"
         },
@@ -378,6 +1014,67 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.20",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "f46e2a8b1794ec80c5ce84e6c6359ffa2d15f5ce6bd2b8f484252ff6ffba8e7e",
+            "network_sha256": "0c359782a27c408b41a96f8af34b1b86b7f33b04af2a9dc6ae09a8e5da02af55",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "unused_checkpoint_keys": [
+              "teacher.conv0.0.0.weight",
+              "teacher.conv0.0.0.bias",
+              "teacher.conv0.1.0.weight",
+              "teacher.conv0.1.0.bias",
+              "teacher.convblock.0.beta",
+              "teacher.convblock.0.conv.weight",
+              "teacher.convblock.0.conv.bias",
+              "teacher.convblock.1.beta",
+              "teacher.convblock.1.conv.weight",
+              "teacher.convblock.1.conv.bias",
+              "teacher.convblock.2.beta",
+              "teacher.convblock.2.conv.weight",
+              "teacher.convblock.2.conv.bias",
+              "teacher.convblock.3.beta",
+              "teacher.convblock.3.conv.weight",
+              "teacher.convblock.3.conv.bias",
+              "teacher.convblock.4.beta",
+              "teacher.convblock.4.conv.weight",
+              "teacher.convblock.4.conv.bias",
+              "teacher.convblock.5.beta",
+              "teacher.convblock.5.conv.weight",
+              "teacher.convblock.5.conv.bias",
+              "teacher.convblock.6.beta",
+              "teacher.convblock.6.conv.weight",
+              "teacher.convblock.6.conv.bias",
+              "teacher.convblock.7.beta",
+              "teacher.convblock.7.conv.weight",
+              "teacher.convblock.7.conv.bias",
+              "teacher.lastconv.0.weight",
+              "teacher.lastconv.0.bias",
+              "caltime.0.weight",
+              "caltime.0.bias",
+              "caltime.2.weight",
+              "caltime.2.bias",
+              "caltime.4.weight",
+              "caltime.4.bias",
+              "caltime.6.weight",
+              "caltime.6.bias",
+              "caltime.8.weight",
+              "caltime.8.bias"
+            ],
+            "unused_scope": "only modules absent from pinned upstream inference graph;all inference parameters matched",
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.20/scale1.0"
         }
@@ -401,6 +1098,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.18",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "955fc8b552417ae4808999f5d671d024438e904c0bebf766ae6fb61806ce021c",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.18/scale1.0"
         },
@@ -417,6 +1132,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.18",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "955fc8b552417ae4808999f5d671d024438e904c0bebf766ae6fb61806ce021c",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.18/scale1.0"
         },
@@ -433,6 +1166,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.18",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "955fc8b552417ae4808999f5d671d024438e904c0bebf766ae6fb61806ce021c",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.18/scale1.0"
         }
@@ -456,6 +1207,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.17",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "b1ee3186270312a38316e4d53c77b31a60062cfa5636e13d6f0a1dd89bb7b128",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.17/scale1.0"
         },
@@ -472,6 +1241,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.17",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "b1ee3186270312a38316e4d53c77b31a60062cfa5636e13d6f0a1dd89bb7b128",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.17/scale1.0"
         },
@@ -488,6 +1275,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.17",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "b1ee3186270312a38316e4d53c77b31a60062cfa5636e13d6f0a1dd89bb7b128",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.17/scale1.0"
         }
@@ -511,6 +1316,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.17lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "9303f59001bc40e801273828cc0da84b8f7696a9485cd7c45e7796f20ed2f086",
+            "network_sha256": "57ec7e07b42eed83625f1da52da168f10dcdc08f8b7854af920b91ba88eab65d",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.17lite/scale1.0"
         },
@@ -527,6 +1350,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.17lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "9303f59001bc40e801273828cc0da84b8f7696a9485cd7c45e7796f20ed2f086",
+            "network_sha256": "57ec7e07b42eed83625f1da52da168f10dcdc08f8b7854af920b91ba88eab65d",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.17lite/scale1.0"
         },
@@ -543,6 +1384,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.17lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "9303f59001bc40e801273828cc0da84b8f7696a9485cd7c45e7796f20ed2f086",
+            "network_sha256": "57ec7e07b42eed83625f1da52da168f10dcdc08f8b7854af920b91ba88eab65d",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.17lite/scale1.0"
         }
@@ -566,6 +1425,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.15",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "bf969affb3f6e9a09eea8c1da6c51bb22d6da45e92cafb9273689d05e2360dd2",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.15/scale1.0"
         },
@@ -582,6 +1459,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.15",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "bf969affb3f6e9a09eea8c1da6c51bb22d6da45e92cafb9273689d05e2360dd2",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.15/scale1.0"
         },
@@ -598,6 +1493,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.15",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "bf969affb3f6e9a09eea8c1da6c51bb22d6da45e92cafb9273689d05e2360dd2",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.15/scale1.0"
         }
@@ -621,6 +1534,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.15lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "54fe3fb51efb880f64ffe2048a88220ad2b0b3d03f7cb800742e90821dcfb24f",
+            "network_sha256": "57ec7e07b42eed83625f1da52da168f10dcdc08f8b7854af920b91ba88eab65d",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.15lite/scale1.0"
         },
@@ -637,6 +1568,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.15lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "54fe3fb51efb880f64ffe2048a88220ad2b0b3d03f7cb800742e90821dcfb24f",
+            "network_sha256": "57ec7e07b42eed83625f1da52da168f10dcdc08f8b7854af920b91ba88eab65d",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.15lite/scale1.0"
         },
@@ -653,6 +1602,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.15lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "54fe3fb51efb880f64ffe2048a88220ad2b0b3d03f7cb800742e90821dcfb24f",
+            "network_sha256": "57ec7e07b42eed83625f1da52da168f10dcdc08f8b7854af920b91ba88eab65d",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.15lite/scale1.0"
         }
@@ -676,6 +1643,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.14",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "582c9c7ddf15eb9de56ae567cac24a47b2cb72853db5189b828a00ffbf183f8e",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.14/scale1.0"
         },
@@ -692,6 +1677,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.14",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "582c9c7ddf15eb9de56ae567cac24a47b2cb72853db5189b828a00ffbf183f8e",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.14/scale1.0"
         },
@@ -708,6 +1711,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.14",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "582c9c7ddf15eb9de56ae567cac24a47b2cb72853db5189b828a00ffbf183f8e",
+            "network_sha256": "96816a3be79eeb1bb7de89bb27c92d2cb2ee5805357e721d8b230f4cc20a2647",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.14/scale1.0"
         }
@@ -731,6 +1752,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.14lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "9035381a797cadd5762b13026c2c9b8c5e36f9113eba8e0c575d1cbe31cdac30",
+            "network_sha256": "b67af363064086db695ef04e7f1a9879840835367e300ce11d7b80e5d4f062f3",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.14lite/scale1.0"
         },
@@ -747,6 +1786,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.14lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "9035381a797cadd5762b13026c2c9b8c5e36f9113eba8e0c575d1cbe31cdac30",
+            "network_sha256": "b67af363064086db695ef04e7f1a9879840835367e300ce11d7b80e5d4f062f3",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.14lite/scale1.0"
         },
@@ -763,6 +1820,24 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.14lite",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "9035381a797cadd5762b13026c2c9b8c5e36f9113eba8e0c575d1cbe31cdac30",
+            "network_sha256": "b67af363064086db695ef04e7f1a9879840835367e300ce11d7b80e5d4f062f3",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.14lite/scale1.0"
         }
@@ -786,6 +1861,21 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.9.2",
+            "source": {
+              "repo": "Bash2X/RIFE-Models",
+              "revision": "feaf6d11238b4a1e9f015a5d18c18df152affd20",
+              "asset": "RIFE_v4.9.2.zip",
+              "source_type": "public model archive mirror"
+            },
+            "archive_sha256": "f57de4828ae902eec5c1c518bec05edd510f37919b29d5c138cc0d9072b5b63c",
+            "checkpoint_sha256": "ef91580a020abb7ddfbd3a51573dc395cf2c2a9530ff653ef3f8a1fc6845857f",
+            "wrapper_sha256": "5041316615eeb28c1101a764896522ba24316b8c8f6cb0d57358254551fd936d"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.9.2/scale1.0"
         },
@@ -802,6 +1892,21 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.9.2",
+            "source": {
+              "repo": "Bash2X/RIFE-Models",
+              "revision": "feaf6d11238b4a1e9f015a5d18c18df152affd20",
+              "asset": "RIFE_v4.9.2.zip",
+              "source_type": "public model archive mirror"
+            },
+            "archive_sha256": "f57de4828ae902eec5c1c518bec05edd510f37919b29d5c138cc0d9072b5b63c",
+            "checkpoint_sha256": "ef91580a020abb7ddfbd3a51573dc395cf2c2a9530ff653ef3f8a1fc6845857f",
+            "wrapper_sha256": "5041316615eeb28c1101a764896522ba24316b8c8f6cb0d57358254551fd936d"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.9.2/scale1.0"
         },
@@ -818,6 +1923,21 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.9.2",
+            "source": {
+              "repo": "Bash2X/RIFE-Models",
+              "revision": "feaf6d11238b4a1e9f015a5d18c18df152affd20",
+              "asset": "RIFE_v4.9.2.zip",
+              "source_type": "public model archive mirror"
+            },
+            "archive_sha256": "f57de4828ae902eec5c1c518bec05edd510f37919b29d5c138cc0d9072b5b63c",
+            "checkpoint_sha256": "ef91580a020abb7ddfbd3a51573dc395cf2c2a9530ff653ef3f8a1fc6845857f",
+            "wrapper_sha256": "5041316615eeb28c1101a764896522ba24316b8c8f6cb0d57358254551fd936d"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.9.2/scale1.0"
         }
@@ -841,6 +1961,91 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.3",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "7f4bdd625488b55b6433e270751fa77619b733b03473489a1a495fe4fa50591a",
+            "network_sha256": "f2d45d79ccece41e20e1f5aa91363d07666b8fc8c3a331a1ee81b14473db7dde",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "unused_checkpoint_keys": [
+              "block_tea.conv0.0.0.weight",
+              "block_tea.conv0.0.0.bias",
+              "block_tea.conv0.1.0.weight",
+              "block_tea.conv0.1.0.bias",
+              "block_tea.convblock.0.0.weight",
+              "block_tea.convblock.0.0.bias",
+              "block_tea.convblock.1.0.weight",
+              "block_tea.convblock.1.0.bias",
+              "block_tea.convblock.2.0.weight",
+              "block_tea.convblock.2.0.bias",
+              "block_tea.convblock.3.0.weight",
+              "block_tea.convblock.3.0.bias",
+              "block_tea.convblock.4.0.weight",
+              "block_tea.convblock.4.0.bias",
+              "block_tea.convblock.5.0.weight",
+              "block_tea.convblock.5.0.bias",
+              "block_tea.convblock.6.0.weight",
+              "block_tea.convblock.6.0.bias",
+              "block_tea.convblock.7.0.weight",
+              "block_tea.convblock.7.0.bias",
+              "block_tea.lastconv.weight",
+              "block_tea.lastconv.bias",
+              "contextnet.conv1.conv1.0.weight",
+              "contextnet.conv1.conv1.0.bias",
+              "contextnet.conv1.conv2.0.weight",
+              "contextnet.conv1.conv2.0.bias",
+              "contextnet.conv2.conv1.0.weight",
+              "contextnet.conv2.conv1.0.bias",
+              "contextnet.conv2.conv2.0.weight",
+              "contextnet.conv2.conv2.0.bias",
+              "contextnet.conv3.conv1.0.weight",
+              "contextnet.conv3.conv1.0.bias",
+              "contextnet.conv3.conv2.0.weight",
+              "contextnet.conv3.conv2.0.bias",
+              "contextnet.conv4.conv1.0.weight",
+              "contextnet.conv4.conv1.0.bias",
+              "contextnet.conv4.conv2.0.weight",
+              "contextnet.conv4.conv2.0.bias",
+              "unet.down0.conv1.0.weight",
+              "unet.down0.conv1.0.bias",
+              "unet.down0.conv2.0.weight",
+              "unet.down0.conv2.0.bias",
+              "unet.down1.conv1.0.weight",
+              "unet.down1.conv1.0.bias",
+              "unet.down1.conv2.0.weight",
+              "unet.down1.conv2.0.bias",
+              "unet.down2.conv1.0.weight",
+              "unet.down2.conv1.0.bias",
+              "unet.down2.conv2.0.weight",
+              "unet.down2.conv2.0.bias",
+              "unet.down3.conv1.0.weight",
+              "unet.down3.conv1.0.bias",
+              "unet.down3.conv2.0.weight",
+              "unet.down3.conv2.0.bias",
+              "unet.up0.0.weight",
+              "unet.up0.0.bias",
+              "unet.up1.0.weight",
+              "unet.up1.0.bias",
+              "unet.up2.0.weight",
+              "unet.up2.0.bias",
+              "unet.up3.0.weight",
+              "unet.up3.0.bias",
+              "unet.conv.weight",
+              "unet.conv.bias"
+            ],
+            "unused_scope": "only modules absent from pinned upstream inference graph;all inference parameters matched",
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo/4.3/scale1.0"
         },
@@ -857,6 +2062,91 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.3",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "7f4bdd625488b55b6433e270751fa77619b733b03473489a1a495fe4fa50591a",
+            "network_sha256": "f2d45d79ccece41e20e1f5aa91363d07666b8fc8c3a331a1ee81b14473db7dde",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "unused_checkpoint_keys": [
+              "block_tea.conv0.0.0.weight",
+              "block_tea.conv0.0.0.bias",
+              "block_tea.conv0.1.0.weight",
+              "block_tea.conv0.1.0.bias",
+              "block_tea.convblock.0.0.weight",
+              "block_tea.convblock.0.0.bias",
+              "block_tea.convblock.1.0.weight",
+              "block_tea.convblock.1.0.bias",
+              "block_tea.convblock.2.0.weight",
+              "block_tea.convblock.2.0.bias",
+              "block_tea.convblock.3.0.weight",
+              "block_tea.convblock.3.0.bias",
+              "block_tea.convblock.4.0.weight",
+              "block_tea.convblock.4.0.bias",
+              "block_tea.convblock.5.0.weight",
+              "block_tea.convblock.5.0.bias",
+              "block_tea.convblock.6.0.weight",
+              "block_tea.convblock.6.0.bias",
+              "block_tea.convblock.7.0.weight",
+              "block_tea.convblock.7.0.bias",
+              "block_tea.lastconv.weight",
+              "block_tea.lastconv.bias",
+              "contextnet.conv1.conv1.0.weight",
+              "contextnet.conv1.conv1.0.bias",
+              "contextnet.conv1.conv2.0.weight",
+              "contextnet.conv1.conv2.0.bias",
+              "contextnet.conv2.conv1.0.weight",
+              "contextnet.conv2.conv1.0.bias",
+              "contextnet.conv2.conv2.0.weight",
+              "contextnet.conv2.conv2.0.bias",
+              "contextnet.conv3.conv1.0.weight",
+              "contextnet.conv3.conv1.0.bias",
+              "contextnet.conv3.conv2.0.weight",
+              "contextnet.conv3.conv2.0.bias",
+              "contextnet.conv4.conv1.0.weight",
+              "contextnet.conv4.conv1.0.bias",
+              "contextnet.conv4.conv2.0.weight",
+              "contextnet.conv4.conv2.0.bias",
+              "unet.down0.conv1.0.weight",
+              "unet.down0.conv1.0.bias",
+              "unet.down0.conv2.0.weight",
+              "unet.down0.conv2.0.bias",
+              "unet.down1.conv1.0.weight",
+              "unet.down1.conv1.0.bias",
+              "unet.down1.conv2.0.weight",
+              "unet.down1.conv2.0.bias",
+              "unet.down2.conv1.0.weight",
+              "unet.down2.conv1.0.bias",
+              "unet.down2.conv2.0.weight",
+              "unet.down2.conv2.0.bias",
+              "unet.down3.conv1.0.weight",
+              "unet.down3.conv1.0.bias",
+              "unet.down3.conv2.0.weight",
+              "unet.down3.conv2.0.bias",
+              "unet.up0.0.weight",
+              "unet.up0.0.bias",
+              "unet.up1.0.weight",
+              "unet.up1.0.bias",
+              "unet.up2.0.weight",
+              "unet.up2.0.bias",
+              "unet.up3.0.weight",
+              "unet.up3.0.bias",
+              "unet.conv.weight",
+              "unet.conv.bias"
+            ],
+            "unused_scope": "only modules absent from pinned upstream inference graph;all inference parameters matched",
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
           "source_group": "runs/rife-model64/vimeo7-v1/vimeo7/4.3/scale1.0"
         },
@@ -873,6 +2163,91 @@
             "torch": "2.1.0+cu121",
             "opencv": "4.12.0"
           },
+          "predictor": {
+            "model": "4.3",
+            "source_repo": "HolyWu/vs-rife",
+            "source_revision": "3488617283db7c428a83ba4a19382285da698b6a",
+            "checkpoint_sha256": "7f4bdd625488b55b6433e270751fa77619b733b03473489a1a495fe4fa50591a",
+            "network_sha256": "f2d45d79ccece41e20e1f5aa91363d07666b8fc8c3a331a1ee81b14473db7dde",
+            "warp_sha256": "f17b5aea73676c059b4c155852217c954d5b4eb19cc08eff40b43edd6055ab73",
+            "scale_list": [
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "unused_checkpoint_keys": [
+              "block_tea.conv0.0.0.weight",
+              "block_tea.conv0.0.0.bias",
+              "block_tea.conv0.1.0.weight",
+              "block_tea.conv0.1.0.bias",
+              "block_tea.convblock.0.0.weight",
+              "block_tea.convblock.0.0.bias",
+              "block_tea.convblock.1.0.weight",
+              "block_tea.convblock.1.0.bias",
+              "block_tea.convblock.2.0.weight",
+              "block_tea.convblock.2.0.bias",
+              "block_tea.convblock.3.0.weight",
+              "block_tea.convblock.3.0.bias",
+              "block_tea.convblock.4.0.weight",
+              "block_tea.convblock.4.0.bias",
+              "block_tea.convblock.5.0.weight",
+              "block_tea.convblock.5.0.bias",
+              "block_tea.convblock.6.0.weight",
+              "block_tea.convblock.6.0.bias",
+              "block_tea.convblock.7.0.weight",
+              "block_tea.convblock.7.0.bias",
+              "block_tea.lastconv.weight",
+              "block_tea.lastconv.bias",
+              "contextnet.conv1.conv1.0.weight",
+              "contextnet.conv1.conv1.0.bias",
+              "contextnet.conv1.conv2.0.weight",
+              "contextnet.conv1.conv2.0.bias",
+              "contextnet.conv2.conv1.0.weight",
+              "contextnet.conv2.conv1.0.bias",
+              "contextnet.conv2.conv2.0.weight",
+              "contextnet.conv2.conv2.0.bias",
+              "contextnet.conv3.conv1.0.weight",
+              "contextnet.conv3.conv1.0.bias",
+              "contextnet.conv3.conv2.0.weight",
+              "contextnet.conv3.conv2.0.bias",
+              "contextnet.conv4.conv1.0.weight",
+              "contextnet.conv4.conv1.0.bias",
+              "contextnet.conv4.conv2.0.weight",
+              "contextnet.conv4.conv2.0.bias",
+              "unet.down0.conv1.0.weight",
+              "unet.down0.conv1.0.bias",
+              "unet.down0.conv2.0.weight",
+              "unet.down0.conv2.0.bias",
+              "unet.down1.conv1.0.weight",
+              "unet.down1.conv1.0.bias",
+              "unet.down1.conv2.0.weight",
+              "unet.down1.conv2.0.bias",
+              "unet.down2.conv1.0.weight",
+              "unet.down2.conv1.0.bias",
+              "unet.down2.conv2.0.weight",
+              "unet.down2.conv2.0.bias",
+              "unet.down3.conv1.0.weight",
+              "unet.down3.conv1.0.bias",
+              "unet.down3.conv2.0.weight",
+              "unet.down3.conv2.0.bias",
+              "unet.up0.0.weight",
+              "unet.up0.0.bias",
+              "unet.up1.0.weight",
+              "unet.up1.0.bias",
+              "unet.up2.0.weight",
+              "unet.up2.0.bias",
+              "unet.up3.0.weight",
+              "unet.up3.0.bias",
+              "unet.conv.weight",
+              "unet.conv.bias"
+            ],
+            "unused_scope": "only modules absent from pinned upstream inference graph;all inference parameters matched",
+            "standard_control": "4.25 byte-identical checkpoint and3case exactFP32/uint8"
+          },
+          "script_sha256": "43fdaa392d95ce4351a05e26854196bcc48209700a47e8b2804c3e1b79f8029f",
+          "metric_head_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+          "metric_trunk_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
           "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
           "source_group": "runs/rife-model64/vimeo7-v1/atd/4.3/scale1.0"
         }
