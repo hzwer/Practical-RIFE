@@ -8,7 +8,9 @@ the same 64 fixed inputs across models. The mean LPIPS is
 `(Vimeo_mean + Vimeo7_mean + ATD_mean)/3`. Mean latency is the mean of all 192
 warmed model inference times; with 64 cases per domain this also equals the mean
 of the three domain latency means. Overall fields remain pending until all
-three groups are complete.
+three groups are complete. Sixteen model rows are complete;3.8 and3.1 remain
+pending because their linked Google Drive archives timed out and the Baidu
+public-share verification did not complete. Their original download links are retained.
 
 Latency excludes weight loading, input decode/preparation, LPIPS and PNG writing.
 Discard two warmup calls, then measure one forward per case. Only means are
@@ -72,6 +74,9 @@ the linked results metadata.
 | 4.9.2 standard | Vimeo 448×256 | 64 | 0.018970 | 229.5 |
 | 4.9.2 standard | Vimeo7 im1/im7→im4 | 64 | 0.003636 | 241.4 |
 | 4.9.2 standard | ATD community 960×540 | 64 | 0.045823 | 1045.8 |
+| 4.3 standard | Vimeo 448×256 | 64 | 0.028803 | 179.8 |
+| 4.3 standard | Vimeo7 im1/im7→im4 | 64 | 0.003788 | 158.3 |
+| 4.3 standard | ATD community 960×540 | 64 | 0.046260 | 650.8 |
 
 Per-domain latency depends on the CPU worker. These timings replace the
 initial measurements from separate workers. Overall three-domain means
@@ -109,7 +114,11 @@ Sources:
 - [4.25 public weight mirror](https://huggingface.co/Upsampler/rife-4-25/tree/f0fcc3b4c1d3a536baef3b496a235b7128a497c6);
   its card states the official weights are mirrored unchanged.
 - [4.9.2 public archive mirror](https://huggingface.co/Bash2X/RIFE-Models/tree/feaf6d11238b4a1e9f015a5d18c18df152affd20);the archive's own wrapper and inference weights are used.
-- [Community PyTorch network sources](https://github.com/HolyWu/vs-rife/tree/3488617283db7c428a83ba4a19382285da698b6a/vsrife);the 4.25 standard checkpoint is byte-identical to the existing mirror and a three-case control matches FP32 outputs exactly. Other versions require matching inference weights.
+- [Community PyTorch network sources](https://github.com/HolyWu/vs-rife/tree/3488617283db7c428a83ba4a19382285da698b6a/vsrife);the 4.25 standard checkpoint is byte-identical to the existing mirror and a three-case control matches FP32 outputs exactly. Other versions require matching inference weights. For4.3,the pinned community
+inference graph contains block0..block3 and warping;archived `block_tea`,
+`contextnet` and `unet` modules are absent from that graph. The loader verifies
+that they are not referenced,keeps all inference parameters matched,and records
+the unused checkpoint keys in runtime metadata.
 
 
 ## Reproduce426
