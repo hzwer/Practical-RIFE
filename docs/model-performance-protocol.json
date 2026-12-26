@@ -2,7 +2,7 @@
   "cases_per_domain": 64,
   "domains": {
     "vimeo": "native448x256 first64existingvalidationIDs",
-    "4k": "native3840x2160 BBBtriplets",
+    "2k": "2560x1440 BBBtriplets;OpenCV INTER_AREA from native4K source",
     "atd": "native960x540 communitytriplets"
   },
   "models": "one row per standard/lite checkpoint;all18download entries",
@@ -13,8 +13,8 @@
     "threads": 4,
     "timestep": 0.5
   },
-  "LPIPS": "AlexNetv0.1;RGBuint8round/clamp[-1,1],native,noresize",
-  "LPIPS_mean": "arithmeticmean(Vimeo_mean,4K_mean,ATD_mean);eachN64",
+  "LPIPS": "AlexNetv0.1;RGBuint8round/clamp[-1,1],evaluationresolution,nofurtherresize",
+  "LPIPS_mean": "arithmeticmean(Vimeo_mean,2K_mean,ATD_mean);eachN64",
   "latency": "mean of192warmedmodel-forwardwalltimes;2warmups;loading,IOandLPIPSexcluded;stateCPUmodel",
   "latency_domain_means": "keptinresultsdetail;displaymeanonly",
   "incomplete": "domainmeanscanbefilledwith64cases;overallmeansblankuntilallthreecomplete",

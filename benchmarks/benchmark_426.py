@@ -161,13 +161,13 @@ def prepare_atd(args, config):
         list(pool.map(download, tasks))
 
 
-def prepare_4k(args, config):
+def prepare_2k(args, config):
     import cv2
-    cases = config["domains"]["4k"]
+    cases = config["domains"]["2k"]
     if all(ready(args.inputs, case) for case in cases):
         return
-    source = config["sources"]["4k"]
-    folder = args.cache/"4k-source"
+    source = config["sources"]["2k"]
+    folder = args.cache/"2k-source"
     folder.mkdir(parents=True, exist_ok=True)
     indices = sorted({index for case in cases for index in case["indices"]})
     chunk_size = 524288
@@ -175,7 +175,7 @@ def prepare_4k(args, config):
         def download(i):
             fetch(source["url"], folder/f"{i:03d}.bin",
                   byte_range=(i*chunk_size, (i+1)*chunk_size-1))
-            print("4K source chunk ready", i+1, "/", count, flush=True)
+            print("2K source chunk ready", i+1, "/", count, flush=True)
         with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
             list(pool.map(download, range(count)))
         prefix = folder/"prefix.mp4"
@@ -192,29 +192,49 @@ def prepare_4k(args, config):
             capture_output=True, text=True, timeout=300)
         files = [folder/f"frame{i:04d}.png" for i in range(1, len(indices)+1)]
         if not all(path.exists() and path.stat().st_size > 0 for path in files):
-            print("4K prefix not yet sufficient:", result.stderr[-300:], flush=True)
+            print("2K source prefix not yet sufficient:", result.stderr[-300:], flush=True)
             continue
-        mapping = dict(zip(indices, files))
-        for case in cases:
-            destination = args.inputs/case["path"]
-            destination.mkdir(parents=True, exist_ok=True)
-            for i, index in enumerate(case["indices"], 1):
-                path = mapping[index]
-                image = cv2.imread(str(path))
-                if image is None or image.shape != (2160, 3840, 3):
-                    raise RuntimeError("Expected true3840x2160 source frames")
-                target = destination/f"im{i}.png"
-                temporary = target.with_suffix(".png.tmp")
-                if temporary.exists():
-                    temporary.unlink()
-                try:
-                    os.link(path, temporary)
-                except OSError:
-                    shutil.copyfile(path, temporary)
-                temporary.replace(target)
+        materialize_2k(args, cases, dict(zip(indices, files)))
         return
-    raise RuntimeError("4K frames unavailable within32MiB prefix; no resized substitute used")
+    raise RuntimeError("Source frames unavailable within32MiB prefix")
 
+
+
+def materialize_2k(args, cases, mapping):
+    """Use one fixed resize per source frame and share it between triplets."""
+    import cv2
+    folder = args.cache/"2k-source"/"resized"
+    folder.mkdir(parents=True, exist_ok=True)
+    prepared = {}
+    for index, source in sorted(mapping.items()):
+        target = folder/f"frame{index:04d}.png"
+        image = cv2.imread(str(source))
+        if image is None or image.shape != (2160, 3840, 3):
+            raise RuntimeError("Expected true3840x2160 source frames")
+        resized = cv2.resize(image, (2560, 1440), interpolation=cv2.INTER_AREA)
+        if not target.exists() or target.stat().st_size == 0:
+            temporary = target.with_name(target.stem+".tmp.png")
+            if not cv2.imwrite(str(temporary), resized):
+                raise RuntimeError("Cannot write2K frame")
+            temporary.replace(target)
+        else:
+            import numpy as np
+            if not np.array_equal(cv2.imread(str(target)), resized):
+                raise RuntimeError("Existing2K frame does not match fixed resize")
+        prepared[index] = target
+    for case in cases:
+        destination = args.inputs/case["path"]
+        destination.mkdir(parents=True, exist_ok=True)
+        for i, index in enumerate(case["indices"], 1):
+            target = destination/f"im{i}.png"
+            temporary = target.with_suffix(".png.tmp")
+            if temporary.exists():
+                temporary.unlink()
+            try:
+                os.link(prepared[index], temporary)
+            except OSError:
+                shutil.copyfile(prepared[index], temporary)
+            temporary.replace(target)
 
 def evaluate(args, config, model_dir, domain):
     import cv2
@@ -246,7 +266,7 @@ def evaluate(args, config, model_dir, domain):
                 "torch":torch.__version__, "numpy":np.__version__,
                 "opencv":cv2.__version__, "platform":platform.platform(),
                 "latency":"warmed model-forward only; loading, transfers, quantization, LPIPS and PNG writing excluded",
-                "warmup_calls_per_shape":2, "metric":"LPIPS AlexNetv0.1 native RGBuint8 nearest-round/clamp [-1,1]",
+                "warmup_calls_per_shape":2, "metric":"LPIPS AlexNetv0.1 evaluation-resolution RGBuint8 nearest-round/clamp [-1,1]",
                 "metric_head_sha256":sha(Path(lpips.__file__).parent/"weights/v0.1/alex.pth"),
                 "metric_trunk_sha256":sha(Path(torch.hub.get_dir())/"checkpoints/alexnet-owt-7be5be79.pth")}
     if (output/"protocol.json").exists() and json.loads((output/"protocol.json").read_text()) != protocol:
@@ -307,7 +327,7 @@ def evaluate(args, config, model_dir, domain):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--domain", choices=("all", "vimeo", "4k", "atd"), default="all")
+    parser.add_argument("--domain", choices=("all", "vimeo", "2k", "atd"), default="all")
     parser.add_argument("--cache", type=Path, default=REPO/".benchmark426/cache")
     parser.add_argument("--inputs", type=Path, default=REPO/".benchmark426/inputs")
     parser.add_argument("--output", type=Path, default=REPO/".benchmark426/results")
@@ -320,7 +340,7 @@ def main():
     if args.threads < 1:
         parser.error("--threads must be positive")
     config = json.loads(CONFIG.read_text())
-    if args.domain in ("all", "4k") and not all(ready(args.inputs, case) for case in config["domains"]["4k"]):
+    if args.domain in ("all", "2k") and not all(ready(args.inputs, case) for case in config["domains"]["2k"]):
         if not args.ffmpeg:
             try:
                 import imageio_ffmpeg
@@ -328,14 +348,14 @@ def main():
             except ImportError:
                 args.ffmpeg = shutil.which("ffmpeg")
         if not args.ffmpeg:
-            parser.error("Install imageio-ffmpeg or pass --ffmpeg to prepare native4K samples")
-    domains = ("vimeo", "atd", "4k") if args.domain == "all" else (args.domain,)
+            parser.error("Install imageio-ffmpeg or pass --ffmpeg to prepare 2K samples from the native4K source")
+    domains = ("vimeo", "atd", "2k") if args.domain == "all" else (args.domain,)
     args.cache.mkdir(parents=True, exist_ok=True)
     model_dir = prepare_model(args, config)
     summaries = {}
     for domain in domains:
-        print("Preparing64 native cases:", domain, flush=True)
-        {"vimeo":prepare_vimeo, "atd":prepare_atd, "4k":prepare_4k}[domain](args, config)
+        print("Preparing64 cases:", domain, flush=True)
+        {"vimeo":prepare_vimeo, "atd":prepare_atd, "2k":prepare_2k}[domain](args, config)
         summaries[domain] = evaluate(args, config, model_dir, domain)
         print("DOMAIN_DONE", domain, summaries[domain], flush=True)
     result = {"model":"4.26", "scale":1, "device":args.device, "threads":args.threads,
