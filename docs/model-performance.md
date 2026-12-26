@@ -1,11 +1,11 @@
 # Sampled model performance
 
 The README uses one row per model with:
-**Vimeo 64 LPIPS / 2K 64 LPIPS / ATD 64 LPIPS / mean LPIPS / mean latency**.
+**Vimeo 64 LPIPS / Vimeo7 64 LPIPS / ATD 64 LPIPS / mean LPIPS / mean latency**.
 
 All model rows use scale 1, FP32, CPU, 4 threads initially. Each domain reuses
 the same 64 fixed inputs across models. The mean LPIPS is
-`(Vimeo_mean + 2K_mean + ATD_mean)/3`. Mean latency is the mean of all 192
+`(Vimeo_mean + Vimeo7_mean + ATD_mean)/3`. Mean latency is the mean of all 192
 warmed model inference times; with 64 cases per domain this also equals the mean
 of the three domain latency means. Overall fields remain pending until all
 three groups are complete.
@@ -22,13 +22,12 @@ displayed. CPU / GPU results stay separate. A batch on one worker compares
 ## Completed domain measurements
 
 Vimeo and ATD measurements below are from the completed shared-worker batch.
-2K measurements use a later CPU worker; per-domain hardware is recorded in the
-linked results metadata.
+Vimeo7 uses frames 1 and 7 to predict frame 4; per-domain hardware is recorded in
+the linked results metadata.
 
 | Model | Domain | Cases | Mean LPIPS ↓ | Mean CPU latency (ms) |
 |---|---|---:|---:|---:|
 | 4.26 standard | Vimeo 448×256 | 64 | 0.016732 | 247.7 |
-| 4.26 standard | 2K 2560×1440 | 64 | 0.007146 | 7923.8 |
 | 4.26 standard | ATD community 960×540 | 64 | 0.041108 | 1193.8 |
 | 4.25 standard | Vimeo 448×256 | 64 | 0.016817 | 249.5 |
 | 4.25 standard | ATD community 960×540 | 64 | 0.041482 | 1214.2 |
@@ -44,14 +43,14 @@ remain pending until all three groups have 64 measurements.
 |---|---:|---:|---:|---:|
 | 4.26 standard | 1 | 64 | 0.008623 | 3644.4 |
 
-1080p is retained here and excluded from the requested Vimeo/2K/ATD averages.
+1080p is retained here and excluded from the requested Vimeo/Vimeo7/ATD averages.
 
 ## Inputs and predictor
 
 Vimeo uses 64 existing validation triplets, native 448×256, im1/im3→im2.
 ATD uses 64 existing community-mirror triplets, native 960×540; equivalence to the
-official test set is unverified. BBB 2K inputs use OpenCV INTER_AREA to resize native 3840×2160 frames to
-2560×1440. All 64 triplets come from a short window of one film.
+official test set is unverified. Vimeo7 uses actual seven-frame sequences from a pinned community archive,
+with im1/im7→im4 at native 448×256. Equivalence to the official split is unverified.
 These are simple model comparisons, not 64 independent-video benchmarks.
 
 The predictor uses original A/B endpoints, t=0.5, no TTA and current script
@@ -61,12 +60,12 @@ The demo's byte truncation is a different convention.
 
 Sources:
 
+- [Vimeo7 community archive, fixed revision](https://huggingface.co/datasets/spzhu/Ranked-Vimeo-90K/tree/41cdd4ecb7552f2f03f3b040e42bc2a85595b2a3);64 actual septuplets, im1/im7→im4.
 - [ATD mirror, fixed revision](https://huggingface.co/datasets/ProgramYourFace/ATD-12k/tree/bc613323fa3721a36ffec39886a04eb6fff6b6f2).
-- [BBB Sunflower downloads](https://bbb3d.renderfarming.net/download.html), CC-BY 3.0:
-  Blender Foundation 2008 / Janus B.Kristensen 2013 Sunflower changes.
 - [Author's 4.26 archive](https://huggingface.co/hzwer/RIFE/tree/01fdc7e97404120c243c3ea7b427046e5dc7643e).
 - [4.25 public weight mirror](https://huggingface.co/Upsampler/rife-4-25/tree/f0fcc3b4c1d3a536baef3b496a235b7128a497c6);
   its card states the official weights are mirrored unchanged.
+- [Community PyTorch network sources](https://github.com/HolyWu/vs-rife/tree/3488617283db7c428a83ba4a19382285da698b6a/vsrife);the 4.25 standard checkpoint is byte-identical to the existing mirror and a three-case control matches FP32 outputs exactly. Other versions require matching inference weights.
 
 
 ## Reproduce426
@@ -79,7 +78,7 @@ bash tools/benchmark_426.sh
 
 The command creates `.benchmark426/venv`, installs pinned CPU PyTorch/metric
 dependencies, downloads the author's fixed 4.26 archive and prepares the same
-64 Vimeo, 64 ATD community and 64 2K inputs. Source revisions and sample
+64 Vimeo, 64 ATD community and 64 Vimeo7 inputs. Source revisions and sample
 IDs are in [manifest426.json](../benchmarks/manifest426.json).
 Model SHA-256 is checked. Data/model downloads and completed case results are
 cached so the same command can continue after an interruption.
@@ -87,12 +86,10 @@ cached so the same command can continue after an interruption.
 Default settings match the table: scale 1, FP32, CPU with four threads, t=0.5 and two warmup
 calls. `summary.json` contains the three LPIPS scores, their arithmetic mean and
 mean model forward latency. Hardware changes latency; CPU/GPU/library changes
-can also produce small numerical differences. The 4.26 reference row is complete; the fresh reproduction workflow is still
-being verified.
+can also produce small numerical differences. The Vimeo7 reference batch and fresh reproduction workflow are being verified.
 
-Requirements: Python 3.10 or 3.11 with venv and a compute machine with 16 GB RAM for
-the full 2K run. FFmpeg is supplied by the pinned `imageio-ffmpeg` package.
-First setup includes dependency and input downloads; subsequent runs reuse
+Requirements: Python 3.10 or 3.11 with venv and a compute machine with 8 GB RAM for
+the full Vimeo/Vimeo7/ATD run. First setup includes dependency and input downloads; subsequent runs reuse
 them. The initial benchmark may take tens of minutes or longer on CPU.
 
 Run a smaller domain first:
@@ -110,6 +107,6 @@ BENCHMARK_SKIP_INSTALL=1 BENCHMARK_PYTHON=python3 bash tools/benchmark_426.sh \
 
 The manifest describes the expected input paths. `--hf-endpoint` or
 `HF_ENDPOINT` can select `https://hf-mirror.com` for the same pinned HuggingFace
-sources. `--ffmpeg` overrides the executable. `--device cuda` is explicit and
+sources. `--device cuda` is explicit and
 requires a CUDA-capable PyTorch environment; it does not reproduce CPU latency.
 No RIFE/FFmpeg runtime defaults are changed by this benchmark entry point.

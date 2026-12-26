@@ -31,18 +31,18 @@
       "repo": "ProgramYourFace/ATD-12k",
       "revision": "bc613323fa3721a36ffec39886a04eb6fff6b6f2"
     },
-    "2k": {
-      "url": "https://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_2160p_60fps_normal.mp4",
-      "max_prefix_bytes": 33554432,
-      "source_dimensions": [
-        3840,
-        2160
+    "vimeo7": {
+      "repo": "spzhu/Ranked-Vimeo-90K",
+      "revision": "41cdd4ecb7552f2f03f3b040e42bc2a85595b2a3",
+      "asset": "00001.tar",
+      "frames": [
+        1,
+        4,
+        7
       ],
-      "dimensions": [
-        2560,
-        1440
-      ],
-      "resize": "OpenCV INTER_AREA from native4K source"
+      "selection": "first64 complete septuplets in pinned tar;officialsplit unverified",
+      "size": 13240320,
+      "archive_sha256": "d52dc8dcd92fe20a120d793535bbd551d5bf664f0f1886d7707cc30e19cd1ac3"
     }
   },
   "domains": {
@@ -1394,838 +1394,902 @@
         ]
       }
     ],
-    "2k": [
+    "vimeo7": [
       {
-        "id": "bbb-1440p/case000",
-        "path": "hd_anime/bbb-1440p/case000",
+        "id": "00001/0001",
+        "path": "vimeo7-eval/00001/0001",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          599,
-          600,
-          601
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case001",
-        "path": "hd_anime/bbb-1440p/case001",
+        "id": "00001/0002",
+        "path": "vimeo7-eval/00001/0002",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          600,
-          602,
-          604
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case002",
-        "path": "hd_anime/bbb-1440p/case002",
+        "id": "00001/0003",
+        "path": "vimeo7-eval/00001/0003",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          601,
-          604,
-          607
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case003",
-        "path": "hd_anime/bbb-1440p/case003",
+        "id": "00001/0004",
+        "path": "vimeo7-eval/00001/0004",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          605,
-          606,
-          607
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case004",
-        "path": "hd_anime/bbb-1440p/case004",
+        "id": "00001/0005",
+        "path": "vimeo7-eval/00001/0005",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          606,
-          608,
-          610
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case005",
-        "path": "hd_anime/bbb-1440p/case005",
+        "id": "00001/0006",
+        "path": "vimeo7-eval/00001/0006",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          607,
-          610,
-          613
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case006",
-        "path": "hd_anime/bbb-1440p/case006",
+        "id": "00001/0007",
+        "path": "vimeo7-eval/00001/0007",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          611,
-          612,
-          613
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case007",
-        "path": "hd_anime/bbb-1440p/case007",
+        "id": "00001/0008",
+        "path": "vimeo7-eval/00001/0008",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          612,
-          614,
-          616
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case008",
-        "path": "hd_anime/bbb-1440p/case008",
+        "id": "00001/0009",
+        "path": "vimeo7-eval/00001/0009",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          613,
-          616,
-          619
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case009",
-        "path": "hd_anime/bbb-1440p/case009",
+        "id": "00001/0010",
+        "path": "vimeo7-eval/00001/0010",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          617,
-          618,
-          619
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case010",
-        "path": "hd_anime/bbb-1440p/case010",
+        "id": "00001/0011",
+        "path": "vimeo7-eval/00001/0011",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          618,
-          620,
-          622
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case011",
-        "path": "hd_anime/bbb-1440p/case011",
+        "id": "00001/0012",
+        "path": "vimeo7-eval/00001/0012",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          619,
-          622,
-          625
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case012",
-        "path": "hd_anime/bbb-1440p/case012",
+        "id": "00001/0013",
+        "path": "vimeo7-eval/00001/0013",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          623,
-          624,
-          625
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case013",
-        "path": "hd_anime/bbb-1440p/case013",
+        "id": "00001/0014",
+        "path": "vimeo7-eval/00001/0014",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          624,
-          626,
-          628
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case014",
-        "path": "hd_anime/bbb-1440p/case014",
+        "id": "00001/0015",
+        "path": "vimeo7-eval/00001/0015",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          625,
-          628,
-          631
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case015",
-        "path": "hd_anime/bbb-1440p/case015",
+        "id": "00001/0016",
+        "path": "vimeo7-eval/00001/0016",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          629,
-          630,
-          631
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case016",
-        "path": "hd_anime/bbb-1440p/case016",
+        "id": "00001/0017",
+        "path": "vimeo7-eval/00001/0017",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          630,
-          632,
-          634
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case017",
-        "path": "hd_anime/bbb-1440p/case017",
+        "id": "00001/0018",
+        "path": "vimeo7-eval/00001/0018",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          631,
-          634,
-          637
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case018",
-        "path": "hd_anime/bbb-1440p/case018",
+        "id": "00001/0019",
+        "path": "vimeo7-eval/00001/0019",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          635,
-          636,
-          637
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case019",
-        "path": "hd_anime/bbb-1440p/case019",
+        "id": "00001/0020",
+        "path": "vimeo7-eval/00001/0020",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          636,
-          638,
-          640
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case020",
-        "path": "hd_anime/bbb-1440p/case020",
+        "id": "00001/0021",
+        "path": "vimeo7-eval/00001/0021",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          637,
-          640,
-          643
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case021",
-        "path": "hd_anime/bbb-1440p/case021",
+        "id": "00001/0022",
+        "path": "vimeo7-eval/00001/0022",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          641,
-          642,
-          643
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case022",
-        "path": "hd_anime/bbb-1440p/case022",
+        "id": "00001/0023",
+        "path": "vimeo7-eval/00001/0023",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          642,
-          644,
-          646
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case023",
-        "path": "hd_anime/bbb-1440p/case023",
+        "id": "00001/0024",
+        "path": "vimeo7-eval/00001/0024",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          643,
-          646,
-          649
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case024",
-        "path": "hd_anime/bbb-1440p/case024",
+        "id": "00001/0025",
+        "path": "vimeo7-eval/00001/0025",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          647,
-          648,
-          649
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case025",
-        "path": "hd_anime/bbb-1440p/case025",
+        "id": "00001/0026",
+        "path": "vimeo7-eval/00001/0026",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          648,
-          650,
-          652
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case026",
-        "path": "hd_anime/bbb-1440p/case026",
+        "id": "00001/0027",
+        "path": "vimeo7-eval/00001/0027",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          649,
-          652,
-          655
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case027",
-        "path": "hd_anime/bbb-1440p/case027",
+        "id": "00001/0028",
+        "path": "vimeo7-eval/00001/0028",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          653,
-          654,
-          655
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case028",
-        "path": "hd_anime/bbb-1440p/case028",
+        "id": "00001/0029",
+        "path": "vimeo7-eval/00001/0029",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          654,
-          656,
-          658
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case029",
-        "path": "hd_anime/bbb-1440p/case029",
+        "id": "00001/0030",
+        "path": "vimeo7-eval/00001/0030",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          655,
-          658,
-          661
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case030",
-        "path": "hd_anime/bbb-1440p/case030",
+        "id": "00001/0031",
+        "path": "vimeo7-eval/00001/0031",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          659,
-          660,
-          661
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case031",
-        "path": "hd_anime/bbb-1440p/case031",
+        "id": "00001/0032",
+        "path": "vimeo7-eval/00001/0032",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          660,
-          662,
-          664
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case032",
-        "path": "hd_anime/bbb-1440p/case032",
+        "id": "00001/0033",
+        "path": "vimeo7-eval/00001/0033",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          661,
-          664,
-          667
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case033",
-        "path": "hd_anime/bbb-1440p/case033",
+        "id": "00001/0034",
+        "path": "vimeo7-eval/00001/0034",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          665,
-          666,
-          667
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case034",
-        "path": "hd_anime/bbb-1440p/case034",
+        "id": "00001/0035",
+        "path": "vimeo7-eval/00001/0035",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          666,
-          668,
-          670
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case035",
-        "path": "hd_anime/bbb-1440p/case035",
+        "id": "00001/0036",
+        "path": "vimeo7-eval/00001/0036",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          667,
-          670,
-          673
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case036",
-        "path": "hd_anime/bbb-1440p/case036",
+        "id": "00001/0037",
+        "path": "vimeo7-eval/00001/0037",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          671,
-          672,
-          673
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case037",
-        "path": "hd_anime/bbb-1440p/case037",
+        "id": "00001/0038",
+        "path": "vimeo7-eval/00001/0038",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          672,
-          674,
-          676
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case038",
-        "path": "hd_anime/bbb-1440p/case038",
+        "id": "00001/0039",
+        "path": "vimeo7-eval/00001/0039",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          673,
-          676,
-          679
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case039",
-        "path": "hd_anime/bbb-1440p/case039",
+        "id": "00001/0040",
+        "path": "vimeo7-eval/00001/0040",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          677,
-          678,
-          679
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case040",
-        "path": "hd_anime/bbb-1440p/case040",
+        "id": "00001/0041",
+        "path": "vimeo7-eval/00001/0041",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          678,
-          680,
-          682
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case041",
-        "path": "hd_anime/bbb-1440p/case041",
+        "id": "00001/0042",
+        "path": "vimeo7-eval/00001/0042",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          679,
-          682,
-          685
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case042",
-        "path": "hd_anime/bbb-1440p/case042",
+        "id": "00001/0043",
+        "path": "vimeo7-eval/00001/0043",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          683,
-          684,
-          685
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case043",
-        "path": "hd_anime/bbb-1440p/case043",
+        "id": "00001/0044",
+        "path": "vimeo7-eval/00001/0044",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          684,
-          686,
-          688
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case044",
-        "path": "hd_anime/bbb-1440p/case044",
+        "id": "00001/0045",
+        "path": "vimeo7-eval/00001/0045",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          685,
-          688,
-          691
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case045",
-        "path": "hd_anime/bbb-1440p/case045",
+        "id": "00001/0046",
+        "path": "vimeo7-eval/00001/0046",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          689,
-          690,
-          691
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case046",
-        "path": "hd_anime/bbb-1440p/case046",
+        "id": "00001/0047",
+        "path": "vimeo7-eval/00001/0047",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          690,
-          692,
-          694
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case047",
-        "path": "hd_anime/bbb-1440p/case047",
+        "id": "00001/0048",
+        "path": "vimeo7-eval/00001/0048",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          691,
-          694,
-          697
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case048",
-        "path": "hd_anime/bbb-1440p/case048",
+        "id": "00001/0049",
+        "path": "vimeo7-eval/00001/0049",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          695,
-          696,
-          697
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case049",
-        "path": "hd_anime/bbb-1440p/case049",
+        "id": "00001/0050",
+        "path": "vimeo7-eval/00001/0050",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          696,
-          698,
-          700
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case050",
-        "path": "hd_anime/bbb-1440p/case050",
+        "id": "00001/0051",
+        "path": "vimeo7-eval/00001/0051",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          697,
-          700,
-          703
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case051",
-        "path": "hd_anime/bbb-1440p/case051",
+        "id": "00001/0052",
+        "path": "vimeo7-eval/00001/0052",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          701,
-          702,
-          703
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case052",
-        "path": "hd_anime/bbb-1440p/case052",
+        "id": "00001/0053",
+        "path": "vimeo7-eval/00001/0053",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          702,
-          704,
-          706
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case053",
-        "path": "hd_anime/bbb-1440p/case053",
+        "id": "00001/0054",
+        "path": "vimeo7-eval/00001/0054",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          703,
-          706,
-          709
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case054",
-        "path": "hd_anime/bbb-1440p/case054",
+        "id": "00001/0055",
+        "path": "vimeo7-eval/00001/0055",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          707,
-          708,
-          709
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case055",
-        "path": "hd_anime/bbb-1440p/case055",
+        "id": "00001/0056",
+        "path": "vimeo7-eval/00001/0056",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          708,
-          710,
-          712
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case056",
-        "path": "hd_anime/bbb-1440p/case056",
+        "id": "00001/0057",
+        "path": "vimeo7-eval/00001/0057",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          709,
-          712,
-          715
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case057",
-        "path": "hd_anime/bbb-1440p/case057",
+        "id": "00001/0058",
+        "path": "vimeo7-eval/00001/0058",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          713,
-          714,
-          715
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case058",
-        "path": "hd_anime/bbb-1440p/case058",
+        "id": "00001/0059",
+        "path": "vimeo7-eval/00001/0059",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          714,
-          716,
-          718
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case059",
-        "path": "hd_anime/bbb-1440p/case059",
+        "id": "00001/0060",
+        "path": "vimeo7-eval/00001/0060",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          715,
-          718,
-          721
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case060",
-        "path": "hd_anime/bbb-1440p/case060",
+        "id": "00001/0061",
+        "path": "vimeo7-eval/00001/0061",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          719,
-          720,
-          721
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case061",
-        "path": "hd_anime/bbb-1440p/case061",
+        "id": "00001/0062",
+        "path": "vimeo7-eval/00001/0062",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          720,
-          722,
-          724
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case062",
-        "path": "hd_anime/bbb-1440p/case062",
+        "id": "00001/0063",
+        "path": "vimeo7-eval/00001/0063",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          721,
-          724,
-          727
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       },
       {
-        "id": "bbb-1440p/case063",
-        "path": "hd_anime/bbb-1440p/case063",
+        "id": "00001/0064",
+        "path": "vimeo7-eval/00001/0064",
         "dimensions": [
-          2560,
-          1440
+          448,
+          256
         ],
-        "indices": [
-          725,
-          726,
-          727
-        ]
+        "source_frames": [
+          1,
+          4,
+          7
+        ],
+        "source_archive": "00001.tar"
       }
     ]
   }

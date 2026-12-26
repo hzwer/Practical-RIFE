@@ -4,7 +4,7 @@ benchmark_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 benchmark_python="${BENCHMARK_PYTHON:-python3}"
 if [[ "${BENCHMARK_SKIP_INSTALL:-0}" != "1" ]]; then
   "$benchmark_python" -c 'import sys; assert (3,10) <= sys.version_info[:2] <= (3,11), "Use Python3.10 or3.11 for the pinned benchmark environment"'
-  benchmark_venv="$benchmark_root/.benchmark426/venv"
+  benchmark_venv="${BENCHMARK_WORKDIR:-$benchmark_root/.benchmark426}/venv"
   if [[ ! -x "$benchmark_venv/bin/python" ]]; then
     "$benchmark_python" -m venv "$benchmark_venv"
   fi
