@@ -57,6 +57,9 @@ the linked results metadata.
 | 4.15 lite | Vimeo 448×256 | 64 | 0.016940 | 208.1 |
 | 4.15 lite | Vimeo7 im1/im7→im4 | 64 | 0.003637 | 210.9 |
 | 4.15 lite | ATD community 960×540 | 64 | 0.042886 | 892.8 |
+| 4.14 standard | Vimeo 448×256 | 64 | 0.016402 | 292.6 |
+| 4.14 standard | Vimeo7 im1/im7→im4 | 64 | 0.003552 | 303.7 |
+| 4.14 standard | ATD community 960×540 | 64 | 0.041972 | 1711.5 |
 
 Per-domain latency depends on the CPU worker. These timings replace the
 initial measurements from separate workers. Overall three-domain means
@@ -115,8 +118,11 @@ Default settings match the table: scale 1, FP32, CPU with four threads, t=0.5 an
 calls. `summary.json` contains the three LPIPS scores, their arithmetic mean and
 mean model forward latency. Hardware changes latency; CPU/GPU/library changes
 can also produce small numerical differences. The existing-environment one-command run completed192 cases and reproduced
-all three4.26 LPIPS domain means exactly. Fresh installation and automatic input
-preparation are still being verified.
+all three4.26 LPIPS domain means exactly. Fresh installation, automatic model/input preparation and all192 cases also
+passed. All576 RGB input images match the fixed reference pixels exactly;
+the largest domain LPIPS difference is6.4e-8 (same six decimals).
+Fresh validation used one CPU thread; its timings are separate from the
+four-thread table. [Validation record](../benchmarks/reproduction-validation.json).
 
 Requirements: Python 3.10 or 3.11 with venv and a compute machine with 8 GB RAM for
 the full Vimeo/Vimeo7/ATD run. First setup includes dependency and input downloads; subsequent runs reuse

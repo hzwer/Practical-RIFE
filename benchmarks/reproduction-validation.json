@@ -1,0 +1,30 @@
+{
+  "model": "4.26",
+  "cases_per_domain": 64,
+  "domains": [
+    "vimeo",
+    "vimeo7",
+    "atd"
+  ],
+  "existing_environment": {
+    "cases": 192,
+    "domain_LPIPS_exact": true,
+    "threads": 4
+  },
+  "fresh_environment": {
+    "cases": 192,
+    "images_RGB_exact": 576,
+    "max_abs_domain_LPIPS_difference": 6.368645699694753e-08,
+    "threads": 1,
+    "torch": "2.1.0+cpu",
+    "numpy": "1.26.4",
+    "opencv": "4.10.0",
+    "automatic_model_and_inputs": true,
+    "domain_LPIPS": {
+      "vimeo": 0.016731989075196907,
+      "atd": 0.04110802685318049,
+      "vimeo7": 0.004216177395164777
+    }
+  },
+  "latency": "Fresh1-thread timings are validation-only; main table uses4threads."
+}
