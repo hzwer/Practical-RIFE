@@ -59,29 +59,16 @@ python3 inference_video.py --multi=2 --video=video.mp4 --scale=0.5
 ```
 (If your video has high resolution, such as 4K, we recommend set --scale=0.5 (default 1.0))
 
-### Optional FFmpeg MCI backend
-
-RIFE remains the default. To explicitly use the CPU FFmpeg search16 backend:
+RIFE remains the default. To opt into the CPU FFmpeg MCI search16 backend:
 
 ```bash
 python3 inference_video.py --video=video.mp4 --multi=2 --backend=ffmpeg-mci
 ```
 
-This mode preserves source frames and uses the same exact-duplicate/cut gate.
-Other intervals use MCI, AOBMC, bilateral EPZS, 16-pixel blocks, search16 and
-VSBMC disabled. It requires an `ffmpeg` executable with `minterpolate` on PATH;
-it does not load RIFE weights or use a GPU. Video input is decoded with OpenCV. `--scale`, `--UHD`, `--fp16` and
-a custom `--model` are RIFE-only options. `--img`, `--png`, `--montage`, `--multi`
-and the existing output/audio behavior are supported.
-
-The implementation runs one bounded FFmpeg subprocess per interpolated pair,
-uses RGB/YUV444 conversion and selects the requested interior timestamps from
-`[A,A,B,B]`. Original endpoints bypass that conversion. It is an optional
-traditional alternative, not a guaranteed speedup over GPU RIFE or equal-quality
-replacement. Search16 was preferred to search32+VSBMC in our exploratory study;
-thin detail, occlusion and large motion can regress. Errors stop processing
-rather than silently switch backend. FFmpeg times out after 60 seconds per pair.
-Frames must be at least 32x32 after montage cropping.
+Requires `ffmpeg` with `minterpolate` on PATH; RIFE weights are not loaded.
+Source frames and the duplicate/cut gate are preserved. `--scale`, `--UHD`,
+`--fp16` and custom `--model` options are RIFE-only. This mode starts one FFmpeg
+process per interpolated pair; speed and quality depend on the input.
 
 ```
 python3 inference_video.py --multi=4 --img=input/
