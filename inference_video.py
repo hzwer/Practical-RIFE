@@ -7,7 +7,6 @@ from tqdm import tqdm
 from torch.nn import functional as F
 import warnings
 import _thread
-import skvideo.io
 from queue import Queue, Empty
 from model.frame_gate import classify
 
@@ -68,11 +67,21 @@ parser.add_argument('--png', dest='png', action='store_true', help='whether to v
 parser.add_argument('--ext', dest='ext', type=str, default='mp4', help='vid_out video extension')
 parser.add_argument('--exp', dest='exp', type=int, default=1)
 parser.add_argument('--multi', dest='multi', type=int, default=2)
+parser.add_argument('--backend', choices=['rife', 'ffmpeg-mci'], default='rife',
+                    help='interpolation backend; FFmpeg MCI search16 is opt-in')
 
 args = parser.parse_args()
 if args.exp != 1:
     args.multi = (2 ** args.exp)
 assert (not args.video is None or not args.img is None)
+if args.multi < 2:
+    parser.error('--multi must be at least 2')
+ffmpeg_backend = None
+if args.backend == 'ffmpeg-mci':
+    if args.fp16 or args.UHD or args.scale != 1.0 or args.modelDir != 'train_log':
+        parser.error('--fp16, --UHD, --scale and --model apply only to the RIFE backend')
+    from model.ffmpeg_mci import FFmpegMCI
+    ffmpeg_backend = FFmpegMCI()
 if args.skip:
     print("skip flag is abandoned, please refer to issue #207.")
 if args.UHD and args.scale==1.0:
@@ -81,22 +90,23 @@ assert args.scale in [0.25, 0.5, 1.0, 2.0, 4.0]
 if not args.img is None:
     args.png = True
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+device = torch.device("cuda" if args.backend == "rife" and torch.cuda.is_available() else "cpu")
 torch.set_grad_enabled(False)
-if torch.cuda.is_available():
+if args.backend == 'rife' and torch.cuda.is_available():
     torch.backends.cudnn.enabled = True
     torch.backends.cudnn.benchmark = True
     if(args.fp16):
         torch.set_default_tensor_type(torch.cuda.HalfTensor)
 
-from train_log.RIFE_HDv3 import Model
-model = Model()
-if not hasattr(model, 'version'):
-    model.version = 0
-model.load_model(args.modelDir, -1)
-print("Loaded 3.x/4.x HD model.")
-model.eval()
-model.device()
+if args.backend == 'rife':
+    from train_log.RIFE_HDv3 import Model
+    model = Model()
+    if not hasattr(model, 'version'):
+        model.version = 0
+    model.load_model(args.modelDir, -1)
+    print("Loaded 3.x/4.x HD model.")
+    model.eval()
+    model.device()
 
 if not args.video is None:
     videoCapture = cv2.VideoCapture(args.video)
@@ -108,7 +118,12 @@ if not args.video is None:
         args.fps = fps * args.multi
     else:
         fpsNotAssigned = False
-    videogen = skvideo.io.vreader(args.video)
+    if args.backend == 'ffmpeg-mci':
+        from model.ffmpeg_mci import read_rgb_video
+        videogen = read_rgb_video(args.video)
+    else:
+        import skvideo.io
+        videogen = skvideo.io.vreader(args.video)
     lastframe = next(videogen)
     fourcc = cv2.VideoWriter_fourcc('m', 'p', '4', 'v')
     video_path_wo_ext, ext = os.path.splitext(args.video)
@@ -127,6 +142,8 @@ else:
     lastframe = cv2.imread(os.path.join(args.img, videogen[0]), cv2.IMREAD_UNCHANGED)[:, :, ::-1].copy()
     videogen = videogen[1:]
 h, w, _ = lastframe.shape
+if args.backend == 'ffmpeg-mci' and min(h, w // 2 if args.montage else w) < 32:
+    parser.error('FFmpeg MCI requires frames at least 32x32 after montage cropping')
 vid_out_name = None
 vid_out = None
 if args.png:
@@ -202,34 +219,43 @@ read_buffer = Queue(maxsize=500)
 _thread.start_new_thread(build_read_buffer, (args, read_buffer, videogen))
 _thread.start_new_thread(clear_write_buffer, (args, write_buffer))
 
-I1 = torch.from_numpy(np.transpose(lastframe, (2,0,1))).to(device, non_blocking=True).unsqueeze(0).float() / 255.
-I1 = pad_image(I1)
+if args.backend == 'rife':
+    I1 = torch.from_numpy(np.transpose(lastframe, (2,0,1))).to(device, non_blocking=True).unsqueeze(0).float() / 255.
+    I1 = pad_image(I1)
 
 while True:
     frame = read_buffer.get()
     if frame is None:
         break
-    I0 = I1
     action = classify(lastframe, frame)["action"]
-    if action == "exact_duplicate":
-        output = [I0] * (args.multi - 1)
+    if args.backend == 'ffmpeg-mci':
+        if action in ('exact_duplicate', 'confirmed_cut_candidate'):
+            output = [lastframe] * (args.multi - 1)
+        else:
+            output = ffmpeg_backend.interpolate(lastframe, frame, args.multi)
     else:
-        I1 = torch.from_numpy(np.transpose(frame, (2,0,1))).to(device, non_blocking=True).unsqueeze(0).float() / 255.
-        I1 = pad_image(I1)
-        if action == "confirmed_cut_candidate":
+        I0 = I1
+        if action == "exact_duplicate":
             output = [I0] * (args.multi - 1)
         else:
-            output = make_inference(I0, I1, args.multi - 1)
+            I1 = torch.from_numpy(np.transpose(frame, (2,0,1))).to(device, non_blocking=True).unsqueeze(0).float() / 255.
+            I1 = pad_image(I1)
+            if action == "confirmed_cut_candidate":
+                output = [I0] * (args.multi - 1)
+            else:
+                output = make_inference(I0, I1, args.multi - 1)
 
     if args.montage:
         write_buffer.put(np.concatenate((lastframe, lastframe), 1))
         for mid in output:
-            mid = (((mid[0] * 255.).byte().cpu().numpy().transpose(1, 2, 0)))
+            if args.backend == 'rife':
+                mid = (((mid[0] * 255.).byte().cpu().numpy().transpose(1, 2, 0)))
             write_buffer.put(np.concatenate((lastframe, mid[:h, :w]), 1))
     else:
         write_buffer.put(lastframe)
         for mid in output:
-            mid = (((mid[0] * 255.).byte().cpu().numpy().transpose(1, 2, 0)))
+            if args.backend == 'rife':
+                mid = (((mid[0] * 255.).byte().cpu().numpy().transpose(1, 2, 0)))
             write_buffer.put(mid[:h, :w])
     pbar.update(1)
     lastframe = frame
