@@ -1,36 +1,22 @@
 {
-  "minimum_cases_per_domain": 64,
-  "domains": [
-    "native1080p",
-    "native4K",
-    "ATDcommunity960x540"
-  ],
-  "models_initial": [
-    "4.26standard",
-    "4.25standard",
-    "4.25lite"
-  ],
+  "cases_per_domain": 64,
+  "domains": {
+    "vimeo": "native448x256 first64existingvalidationIDs",
+    "4k": "native3840x2160 BBBtriplets",
+    "atd": "native960x540 communitytriplets"
+  },
+  "models": "one row per standard/lite checkpoint;all18download entries",
   "settings": {
-    "scales": "1080p/ATD1;4K1and.5separate",
-    "precision": "FP32initial",
-    "device": "CPUcomputeinitial;GPUtimingsseparateifavailable",
+    "scale": 1,
+    "precision": "FP32",
+    "device": "CPU",
+    "threads": 4,
     "timestep": 0.5
   },
-  "measurements": {
-    "LPIPS": "AlexNetv0.1 native RGBuint8 round/clamp [-1,1];noresize",
-    "latency": "model-forward walltime;2warmupcalls then1timedforwardpercase;median/P95/mean;metricexcluded",
-    "record": [
-      "device",
-      "threads",
-      "precision",
-      "resolution",
-      "scale",
-      "casecount",
-      "percaseLPIPS",
-      "percaseforward_ms"
-    ],
-    "coldstartup": "separate"
-  },
-  "selection": "fixed64distincttripletsperdomain;reuseallmodels;scale/repetitiondoesnotaddcases",
-  "scope": "simplemodelcomparison; no additionalendtoendtestsuite/source-stratification;ATDcommunitynotclaimedofficial"
+  "LPIPS": "AlexNetv0.1;RGBuint8round/clamp[-1,1],native,noresize",
+  "LPIPS_mean": "arithmeticmean(Vimeo_mean,4K_mean,ATD_mean);eachN64",
+  "latency": "mean of192warmedmodel-forwardwalltimes;2warmups;loading,IOandLPIPSexcluded;stateCPUmodel",
+  "latency_domain_means": "keptinresultsdetail;displaymeanonly",
+  "incomplete": "domainmeanscanbefilledwith64cases;overallmeansblankuntilallthreecomplete",
+  "1080p": "existing64case resultssupplementary,excludedfrommainthree-domainaverages"
 }

@@ -39,28 +39,39 @@ The model downloads below use this project's MIT license. Standard and lite vari
 
 [Older versions](https://github.com/megvii-research/ECCV2022-RIFE/issues/41)
 
-### Sampled performance — in preparation
+### Sampled performance — in progress
 
-Each domain requires **at least 64 distinct cases** before a performance result
-is reported. Scale variants and timing repetitions do not count as extra cases.
-Lower LPIPS is better. Standard/lite models use the same frozen inputs.
+Each model has one row. Vimeo (448×256), native 4K (3840×2160) and
+ATD community (960×540) each use the same **64 cases** for every model.
+Mean LPIPS is the arithmetic mean of the three domain scores. Mean latency
+is the average of all 192 timed model forwards, excluding weight loading and
+LPIPS after two warmup calls. An overall mean is filled only when all three
+domains are complete. Current settings: **scale=1, FP32, CPU, four threads**.
 
-| Model | Native 1080p LPIPS (≥64) | Native 4K LPIPS (≥64) | ATD community 960×540 LPIPS (≥64) |
-|---|---:|---:|---:|
-| 4.26 standard | Pending | Pending | **0.041108** |
-| 4.25 standard | Pending | Pending | Pending |
-| 4.25 lite | Pending | Pending | Pending |
+| Model | Vimeo LPIPS (64) ↓ | 4K LPIPS (64) ↓ | ATD LPIPS (64) ↓ | Mean LPIPS ↓ | Mean latency (ms) ↓ |
+|---|---:|---:|---:|---:|---:|
+| 4.26 standard | 0.016732 | Pending | 0.041108 | Pending | Pending |
+| 4.25 standard | 0.016817 | Pending | 0.041482 | Pending | Pending |
+| 4.25 lite | Pending | Pending | Pending | Pending | Pending |
+| 4.22 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.22 lite | Pending | Pending | Pending | Pending | Pending |
+| 4.21 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.20 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.18 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.17 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.17 lite | Pending | Pending | Pending | Pending | Pending |
+| 4.15 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.15 lite | Pending | Pending | Pending | Pending | Pending |
+| 4.14 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.14 lite | Pending | Pending | Pending | Pending | Pending |
+| 4.9.2 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.3 standard | Pending | Pending | Pending | Pending | Pending |
+| 3.8 standard | Pending | Pending | Pending | Pending | Pending |
+| 3.1 standard | Pending | Pending | Pending | Pending | Pending |
 
-Inference latency excludes weight loading and LPIPS, after two warmup calls.
-The same 64 inputs are reused for each model; CPU and GPU timings stay separate.
-
-| Model | Domain | Scale | Device / precision | Cases | Latency median / P95 |
-|---|---|---:|---|---:|---:|
-| 4.26 standard | ATD community 960×540 | 1 | CPU, 4 threads / FP32 | 64 | **736.6 / 931.3 ms** |
-
-Small pilot results are validation only and are not a performance ranking.
-ATD community data is not yet verified equivalent to the official test set;
-native 4K source preparation is pending. [Sampling and latency protocol](docs/model-performance.md).
+Pending means not yet measured. ATD uses a community mirror; native 4K
+input preparation is ongoing. [Per-domain mean latency, individual results
+and the existing 1080p samples](docs/model-performance.md).
 
 ### Installation
 python <= 3.11
