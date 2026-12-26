@@ -1,0 +1,2223 @@
+{
+  "model": {
+    "repo": "hzwer/RIFE",
+    "revision": "01fdc7e97404120c243c3ea7b427046e5dc7643e",
+    "asset": "RIFEv4.26_0921.zip",
+    "archive_sha256": "1fa9b9cda3d9b8c3e301359e2595960902f97bf926c08598b0e9957a3f3f760e",
+    "checkpoint_sha256": "45c7f74156704769dc9f85cfcaf8552e1e926f9399dcfa3a553dee88fac6f53f"
+  },
+  "sources": {
+    "vimeo": {
+      "repo": "paschalc24/vimeo-90k-test-full",
+      "revision": "7af0ffe8b63dabcadb4dee8cf8c543e269dffb5b",
+      "asset": "data/test-00000-of-00004.parquet",
+      "size": 448338205,
+      "ranges": [
+        [
+          0,
+          201326591
+        ],
+        [
+          444596224,
+          448338204
+        ]
+      ],
+      "row_groups": [
+        0,
+        1
+      ]
+    },
+    "atd": {
+      "repo": "ProgramYourFace/ATD-12k",
+      "revision": "bc613323fa3721a36ffec39886a04eb6fff6b6f2"
+    },
+    "4k": {
+      "url": "https://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_2160p_60fps_normal.mp4",
+      "max_prefix_bytes": 33554432
+    }
+  },
+  "domains": {
+    "vimeo": [
+      {
+        "id": "00001/0389",
+        "path": "00001/0389",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0411",
+        "path": "00001/0411",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0412",
+        "path": "00001/0412",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0413",
+        "path": "00001/0413",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0437",
+        "path": "00001/0437",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0459",
+        "path": "00001/0459",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0461",
+        "path": "00001/0461",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0495",
+        "path": "00001/0495",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0505",
+        "path": "00001/0505",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0581",
+        "path": "00001/0581",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0600",
+        "path": "00001/0600",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0602",
+        "path": "00001/0602",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0603",
+        "path": "00001/0603",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0604",
+        "path": "00001/0604",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0605",
+        "path": "00001/0605",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0621",
+        "path": "00001/0621",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0628",
+        "path": "00001/0628",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0776",
+        "path": "00001/0776",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0778",
+        "path": "00001/0778",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0781",
+        "path": "00001/0781",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0782",
+        "path": "00001/0782",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0786",
+        "path": "00001/0786",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0789",
+        "path": "00001/0789",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0792",
+        "path": "00001/0792",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0793",
+        "path": "00001/0793",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0800",
+        "path": "00001/0800",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0801",
+        "path": "00001/0801",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0810",
+        "path": "00001/0810",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0827",
+        "path": "00001/0827",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0828",
+        "path": "00001/0828",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0958",
+        "path": "00001/0958",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00001/0959",
+        "path": "00001/0959",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0112",
+        "path": "00004/0112",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0128",
+        "path": "00004/0128",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0152",
+        "path": "00004/0152",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0203",
+        "path": "00004/0203",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0218",
+        "path": "00004/0218",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0236",
+        "path": "00004/0236",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0238",
+        "path": "00004/0238",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0293",
+        "path": "00004/0293",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0311",
+        "path": "00004/0311",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0312",
+        "path": "00004/0312",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0378",
+        "path": "00004/0378",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0533",
+        "path": "00004/0533",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0556",
+        "path": "00004/0556",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0567",
+        "path": "00004/0567",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0580",
+        "path": "00004/0580",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0637",
+        "path": "00004/0637",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0639",
+        "path": "00004/0639",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0641",
+        "path": "00004/0641",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0694",
+        "path": "00004/0694",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0695",
+        "path": "00004/0695",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0697",
+        "path": "00004/0697",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0706",
+        "path": "00004/0706",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0711",
+        "path": "00004/0711",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0712",
+        "path": "00004/0712",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0722",
+        "path": "00004/0722",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0821",
+        "path": "00004/0821",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0862",
+        "path": "00004/0862",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0928",
+        "path": "00004/0928",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0930",
+        "path": "00004/0930",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0931",
+        "path": "00004/0931",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0993",
+        "path": "00004/0993",
+        "dimensions": [
+          448,
+          256
+        ]
+      },
+      {
+        "id": "00004/0994",
+        "path": "00004/0994",
+        "dimensions": [
+          448,
+          256
+        ]
+      }
+    ],
+    "atd": [
+      {
+        "id": "atd-community/Disney_v4_0_000024_s2",
+        "path": "hd_anime/atd-community/Disney_v4_0_000024_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_0_000024_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_0_000024_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_0_000024_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_1_000038_s2",
+        "path": "hd_anime/atd-community/Disney_v4_1_000038_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_1_000038_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_1_000038_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_1_000038_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_10_000779_s1",
+        "path": "hd_anime/atd-community/Disney_v4_10_000779_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_10_000779_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_10_000779_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_10_000779_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_11_000116_s2",
+        "path": "hd_anime/atd-community/Disney_v4_11_000116_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_11_000116_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_11_000116_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_11_000116_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_12_000283_s2",
+        "path": "hd_anime/atd-community/Disney_v4_12_000283_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_12_000283_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_12_000283_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_12_000283_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_13_000434_s2",
+        "path": "hd_anime/atd-community/Disney_v4_13_000434_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_13_000434_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_13_000434_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_13_000434_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_14_000004_s1",
+        "path": "hd_anime/atd-community/Disney_v4_14_000004_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_14_000004_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_14_000004_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_14_000004_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_15_000505_s1",
+        "path": "hd_anime/atd-community/Disney_v4_15_000505_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_15_000505_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_15_000505_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_15_000505_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_16_000045_s2",
+        "path": "hd_anime/atd-community/Disney_v4_16_000045_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_16_000045_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_16_000045_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_16_000045_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_17_000582_s2",
+        "path": "hd_anime/atd-community/Disney_v4_17_000582_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_17_000582_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_17_000582_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_17_000582_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_18_000217_s2",
+        "path": "hd_anime/atd-community/Disney_v4_18_000217_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_18_000217_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_18_000217_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_18_000217_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_19_000190_s2",
+        "path": "hd_anime/atd-community/Disney_v4_19_000190_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_19_000190_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_19_000190_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_19_000190_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_2_000727_s1",
+        "path": "hd_anime/atd-community/Disney_v4_2_000727_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_2_000727_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_2_000727_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_2_000727_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_20_000190_s2",
+        "path": "hd_anime/atd-community/Disney_v4_20_000190_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_20_000190_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_20_000190_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_20_000190_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_21_000207_s2",
+        "path": "hd_anime/atd-community/Disney_v4_21_000207_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_21_000207_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_21_000207_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_21_000207_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_22_000743_s2",
+        "path": "hd_anime/atd-community/Disney_v4_22_000743_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_22_000743_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_22_000743_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_22_000743_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_3_002400_s2",
+        "path": "hd_anime/atd-community/Disney_v4_3_002400_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_3_002400_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_3_002400_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_3_002400_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_4_002513_s2",
+        "path": "hd_anime/atd-community/Disney_v4_4_002513_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_4_002513_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_4_002513_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_4_002513_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_6_002227_s2",
+        "path": "hd_anime/atd-community/Disney_v4_6_002227_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_6_002227_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_6_002227_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_6_002227_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_8_001458_s2",
+        "path": "hd_anime/atd-community/Disney_v4_8_001458_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_8_001458_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_8_001458_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_8_001458_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_9_001080_s2",
+        "path": "hd_anime/atd-community/Disney_v4_9_001080_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_9_001080_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_9_001080_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_9_001080_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_0_006090_s3",
+        "path": "hd_anime/atd-community/Japan_v2_0_006090_s3",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_0_006090_s3/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_0_006090_s3/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_0_006090_s3/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_1_002334_s2",
+        "path": "hd_anime/atd-community/Japan_v2_1_002334_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_1_002334_s2/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_1_002334_s2/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_1_002334_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_2_002629_s1",
+        "path": "hd_anime/atd-community/Japan_v2_2_002629_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_2_002629_s1/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_2_002629_s1/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_2_002629_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_3_001135_s3",
+        "path": "hd_anime/atd-community/Japan_v2_3_001135_s3",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_3_001135_s3/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_3_001135_s3/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_3_001135_s3/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_0_000249_s2",
+        "path": "hd_anime/atd-community/Disney_v4_0_000249_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_0_000249_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_0_000249_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_0_000249_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_1_000453_s2",
+        "path": "hd_anime/atd-community/Disney_v4_1_000453_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_1_000453_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_1_000453_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_1_000453_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_10_001041_s1",
+        "path": "hd_anime/atd-community/Disney_v4_10_001041_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_10_001041_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_10_001041_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_10_001041_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_11_000397_s2",
+        "path": "hd_anime/atd-community/Disney_v4_11_000397_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_11_000397_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_11_000397_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_11_000397_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_12_000318_s2",
+        "path": "hd_anime/atd-community/Disney_v4_12_000318_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_12_000318_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_12_000318_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_12_000318_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_13_000447_s2",
+        "path": "hd_anime/atd-community/Disney_v4_13_000447_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_13_000447_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_13_000447_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_13_000447_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_14_000107_s2",
+        "path": "hd_anime/atd-community/Disney_v4_14_000107_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_14_000107_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_14_000107_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_14_000107_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_15_000523_s2",
+        "path": "hd_anime/atd-community/Disney_v4_15_000523_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_15_000523_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_15_000523_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_15_000523_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_16_000058_s2",
+        "path": "hd_anime/atd-community/Disney_v4_16_000058_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_16_000058_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_16_000058_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_16_000058_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_17_000659_s1",
+        "path": "hd_anime/atd-community/Disney_v4_17_000659_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_17_000659_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_17_000659_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_17_000659_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_18_000273_s1",
+        "path": "hd_anime/atd-community/Disney_v4_18_000273_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_18_000273_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_18_000273_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_18_000273_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_19_000419_s2",
+        "path": "hd_anime/atd-community/Disney_v4_19_000419_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_19_000419_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_19_000419_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_19_000419_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_20_000203_s2",
+        "path": "hd_anime/atd-community/Disney_v4_20_000203_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_20_000203_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_20_000203_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_20_000203_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_21_000680_s2",
+        "path": "hd_anime/atd-community/Disney_v4_21_000680_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_21_000680_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_21_000680_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_21_000680_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_22_001079_s2",
+        "path": "hd_anime/atd-community/Disney_v4_22_001079_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_22_001079_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_22_001079_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_22_001079_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_3_002402_s2",
+        "path": "hd_anime/atd-community/Disney_v4_3_002402_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_3_002402_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_3_002402_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_3_002402_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_8_002041_s2",
+        "path": "hd_anime/atd-community/Disney_v4_8_002041_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_8_002041_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_8_002041_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_8_002041_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_9_001095_s1",
+        "path": "hd_anime/atd-community/Disney_v4_9_001095_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_9_001095_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_9_001095_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_9_001095_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_0_006093_s3",
+        "path": "hd_anime/atd-community/Japan_v2_0_006093_s3",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_0_006093_s3/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_0_006093_s3/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_0_006093_s3/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_1_002407_s2",
+        "path": "hd_anime/atd-community/Japan_v2_1_002407_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_1_002407_s2/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_1_002407_s2/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_1_002407_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_2_003627_s3",
+        "path": "hd_anime/atd-community/Japan_v2_2_003627_s3",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_2_003627_s3/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_2_003627_s3/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_2_003627_s3/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Japan_v2_3_001826_s2",
+        "path": "hd_anime/atd-community/Japan_v2_3_001826_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Japan_v2_3_001826_s2/frame1.png",
+          "datasets/test_2k_540p/Japan_v2_3_001826_s2/frame2.png",
+          "datasets/test_2k_540p/Japan_v2_3_001826_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_0_000271_s2",
+        "path": "hd_anime/atd-community/Disney_v4_0_000271_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_0_000271_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_0_000271_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_0_000271_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_1_000679_s2",
+        "path": "hd_anime/atd-community/Disney_v4_1_000679_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_1_000679_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_1_000679_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_1_000679_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_10_001045_s1",
+        "path": "hd_anime/atd-community/Disney_v4_10_001045_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_10_001045_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_10_001045_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_10_001045_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_11_000486_s2",
+        "path": "hd_anime/atd-community/Disney_v4_11_000486_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_11_000486_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_11_000486_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_11_000486_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_12_000320_s2",
+        "path": "hd_anime/atd-community/Disney_v4_12_000320_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_12_000320_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_12_000320_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_12_000320_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_13_000484_s1",
+        "path": "hd_anime/atd-community/Disney_v4_13_000484_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_13_000484_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_13_000484_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_13_000484_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_14_000138_s2",
+        "path": "hd_anime/atd-community/Disney_v4_14_000138_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_14_000138_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_14_000138_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_14_000138_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_15_000537_s1",
+        "path": "hd_anime/atd-community/Disney_v4_15_000537_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_15_000537_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_15_000537_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_15_000537_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_16_000067_s1",
+        "path": "hd_anime/atd-community/Disney_v4_16_000067_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_16_000067_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_16_000067_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_16_000067_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_17_000697_s2",
+        "path": "hd_anime/atd-community/Disney_v4_17_000697_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_17_000697_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_17_000697_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_17_000697_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_18_000305_s2",
+        "path": "hd_anime/atd-community/Disney_v4_18_000305_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_18_000305_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_18_000305_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_18_000305_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_19_000420_s2",
+        "path": "hd_anime/atd-community/Disney_v4_19_000420_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_19_000420_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_19_000420_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_19_000420_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_20_000214_s2",
+        "path": "hd_anime/atd-community/Disney_v4_20_000214_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_20_000214_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_20_000214_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_20_000214_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_21_000729_s1",
+        "path": "hd_anime/atd-community/Disney_v4_21_000729_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_21_000729_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_21_000729_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_21_000729_s1/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_22_001482_s2",
+        "path": "hd_anime/atd-community/Disney_v4_22_001482_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_22_001482_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_22_001482_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_22_001482_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_8_002959_s2",
+        "path": "hd_anime/atd-community/Disney_v4_8_002959_s2",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_8_002959_s2/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_8_002959_s2/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_8_002959_s2/frame3.png"
+        ]
+      },
+      {
+        "id": "atd-community/Disney_v4_9_001564_s1",
+        "path": "hd_anime/atd-community/Disney_v4_9_001564_s1",
+        "dimensions": [
+          960,
+          540
+        ],
+        "source_frames": [
+          "datasets/test_2k_540p/Disney_v4_9_001564_s1/frame1.png",
+          "datasets/test_2k_540p/Disney_v4_9_001564_s1/frame2.png",
+          "datasets/test_2k_540p/Disney_v4_9_001564_s1/frame3.png"
+        ]
+      }
+    ],
+    "4k": [
+      {
+        "id": "bbb-2160p/case000",
+        "path": "hd_anime/bbb-2160p/case000",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          599,
+          600,
+          601
+        ]
+      },
+      {
+        "id": "bbb-2160p/case001",
+        "path": "hd_anime/bbb-2160p/case001",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          600,
+          602,
+          604
+        ]
+      },
+      {
+        "id": "bbb-2160p/case002",
+        "path": "hd_anime/bbb-2160p/case002",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          601,
+          604,
+          607
+        ]
+      },
+      {
+        "id": "bbb-2160p/case003",
+        "path": "hd_anime/bbb-2160p/case003",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          605,
+          606,
+          607
+        ]
+      },
+      {
+        "id": "bbb-2160p/case004",
+        "path": "hd_anime/bbb-2160p/case004",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          606,
+          608,
+          610
+        ]
+      },
+      {
+        "id": "bbb-2160p/case005",
+        "path": "hd_anime/bbb-2160p/case005",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          607,
+          610,
+          613
+        ]
+      },
+      {
+        "id": "bbb-2160p/case006",
+        "path": "hd_anime/bbb-2160p/case006",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          611,
+          612,
+          613
+        ]
+      },
+      {
+        "id": "bbb-2160p/case007",
+        "path": "hd_anime/bbb-2160p/case007",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          612,
+          614,
+          616
+        ]
+      },
+      {
+        "id": "bbb-2160p/case008",
+        "path": "hd_anime/bbb-2160p/case008",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          613,
+          616,
+          619
+        ]
+      },
+      {
+        "id": "bbb-2160p/case009",
+        "path": "hd_anime/bbb-2160p/case009",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          617,
+          618,
+          619
+        ]
+      },
+      {
+        "id": "bbb-2160p/case010",
+        "path": "hd_anime/bbb-2160p/case010",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          618,
+          620,
+          622
+        ]
+      },
+      {
+        "id": "bbb-2160p/case011",
+        "path": "hd_anime/bbb-2160p/case011",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          619,
+          622,
+          625
+        ]
+      },
+      {
+        "id": "bbb-2160p/case012",
+        "path": "hd_anime/bbb-2160p/case012",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          623,
+          624,
+          625
+        ]
+      },
+      {
+        "id": "bbb-2160p/case013",
+        "path": "hd_anime/bbb-2160p/case013",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          624,
+          626,
+          628
+        ]
+      },
+      {
+        "id": "bbb-2160p/case014",
+        "path": "hd_anime/bbb-2160p/case014",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          625,
+          628,
+          631
+        ]
+      },
+      {
+        "id": "bbb-2160p/case015",
+        "path": "hd_anime/bbb-2160p/case015",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          629,
+          630,
+          631
+        ]
+      },
+      {
+        "id": "bbb-2160p/case016",
+        "path": "hd_anime/bbb-2160p/case016",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          630,
+          632,
+          634
+        ]
+      },
+      {
+        "id": "bbb-2160p/case017",
+        "path": "hd_anime/bbb-2160p/case017",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          631,
+          634,
+          637
+        ]
+      },
+      {
+        "id": "bbb-2160p/case018",
+        "path": "hd_anime/bbb-2160p/case018",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          635,
+          636,
+          637
+        ]
+      },
+      {
+        "id": "bbb-2160p/case019",
+        "path": "hd_anime/bbb-2160p/case019",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          636,
+          638,
+          640
+        ]
+      },
+      {
+        "id": "bbb-2160p/case020",
+        "path": "hd_anime/bbb-2160p/case020",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          637,
+          640,
+          643
+        ]
+      },
+      {
+        "id": "bbb-2160p/case021",
+        "path": "hd_anime/bbb-2160p/case021",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          641,
+          642,
+          643
+        ]
+      },
+      {
+        "id": "bbb-2160p/case022",
+        "path": "hd_anime/bbb-2160p/case022",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          642,
+          644,
+          646
+        ]
+      },
+      {
+        "id": "bbb-2160p/case023",
+        "path": "hd_anime/bbb-2160p/case023",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          643,
+          646,
+          649
+        ]
+      },
+      {
+        "id": "bbb-2160p/case024",
+        "path": "hd_anime/bbb-2160p/case024",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          647,
+          648,
+          649
+        ]
+      },
+      {
+        "id": "bbb-2160p/case025",
+        "path": "hd_anime/bbb-2160p/case025",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          648,
+          650,
+          652
+        ]
+      },
+      {
+        "id": "bbb-2160p/case026",
+        "path": "hd_anime/bbb-2160p/case026",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          649,
+          652,
+          655
+        ]
+      },
+      {
+        "id": "bbb-2160p/case027",
+        "path": "hd_anime/bbb-2160p/case027",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          653,
+          654,
+          655
+        ]
+      },
+      {
+        "id": "bbb-2160p/case028",
+        "path": "hd_anime/bbb-2160p/case028",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          654,
+          656,
+          658
+        ]
+      },
+      {
+        "id": "bbb-2160p/case029",
+        "path": "hd_anime/bbb-2160p/case029",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          655,
+          658,
+          661
+        ]
+      },
+      {
+        "id": "bbb-2160p/case030",
+        "path": "hd_anime/bbb-2160p/case030",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          659,
+          660,
+          661
+        ]
+      },
+      {
+        "id": "bbb-2160p/case031",
+        "path": "hd_anime/bbb-2160p/case031",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          660,
+          662,
+          664
+        ]
+      },
+      {
+        "id": "bbb-2160p/case032",
+        "path": "hd_anime/bbb-2160p/case032",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          661,
+          664,
+          667
+        ]
+      },
+      {
+        "id": "bbb-2160p/case033",
+        "path": "hd_anime/bbb-2160p/case033",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          665,
+          666,
+          667
+        ]
+      },
+      {
+        "id": "bbb-2160p/case034",
+        "path": "hd_anime/bbb-2160p/case034",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          666,
+          668,
+          670
+        ]
+      },
+      {
+        "id": "bbb-2160p/case035",
+        "path": "hd_anime/bbb-2160p/case035",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          667,
+          670,
+          673
+        ]
+      },
+      {
+        "id": "bbb-2160p/case036",
+        "path": "hd_anime/bbb-2160p/case036",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          671,
+          672,
+          673
+        ]
+      },
+      {
+        "id": "bbb-2160p/case037",
+        "path": "hd_anime/bbb-2160p/case037",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          672,
+          674,
+          676
+        ]
+      },
+      {
+        "id": "bbb-2160p/case038",
+        "path": "hd_anime/bbb-2160p/case038",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          673,
+          676,
+          679
+        ]
+      },
+      {
+        "id": "bbb-2160p/case039",
+        "path": "hd_anime/bbb-2160p/case039",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          677,
+          678,
+          679
+        ]
+      },
+      {
+        "id": "bbb-2160p/case040",
+        "path": "hd_anime/bbb-2160p/case040",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          678,
+          680,
+          682
+        ]
+      },
+      {
+        "id": "bbb-2160p/case041",
+        "path": "hd_anime/bbb-2160p/case041",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          679,
+          682,
+          685
+        ]
+      },
+      {
+        "id": "bbb-2160p/case042",
+        "path": "hd_anime/bbb-2160p/case042",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          683,
+          684,
+          685
+        ]
+      },
+      {
+        "id": "bbb-2160p/case043",
+        "path": "hd_anime/bbb-2160p/case043",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          684,
+          686,
+          688
+        ]
+      },
+      {
+        "id": "bbb-2160p/case044",
+        "path": "hd_anime/bbb-2160p/case044",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          685,
+          688,
+          691
+        ]
+      },
+      {
+        "id": "bbb-2160p/case045",
+        "path": "hd_anime/bbb-2160p/case045",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          689,
+          690,
+          691
+        ]
+      },
+      {
+        "id": "bbb-2160p/case046",
+        "path": "hd_anime/bbb-2160p/case046",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          690,
+          692,
+          694
+        ]
+      },
+      {
+        "id": "bbb-2160p/case047",
+        "path": "hd_anime/bbb-2160p/case047",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          691,
+          694,
+          697
+        ]
+      },
+      {
+        "id": "bbb-2160p/case048",
+        "path": "hd_anime/bbb-2160p/case048",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          695,
+          696,
+          697
+        ]
+      },
+      {
+        "id": "bbb-2160p/case049",
+        "path": "hd_anime/bbb-2160p/case049",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          696,
+          698,
+          700
+        ]
+      },
+      {
+        "id": "bbb-2160p/case050",
+        "path": "hd_anime/bbb-2160p/case050",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          697,
+          700,
+          703
+        ]
+      },
+      {
+        "id": "bbb-2160p/case051",
+        "path": "hd_anime/bbb-2160p/case051",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          701,
+          702,
+          703
+        ]
+      },
+      {
+        "id": "bbb-2160p/case052",
+        "path": "hd_anime/bbb-2160p/case052",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          702,
+          704,
+          706
+        ]
+      },
+      {
+        "id": "bbb-2160p/case053",
+        "path": "hd_anime/bbb-2160p/case053",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          703,
+          706,
+          709
+        ]
+      },
+      {
+        "id": "bbb-2160p/case054",
+        "path": "hd_anime/bbb-2160p/case054",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          707,
+          708,
+          709
+        ]
+      },
+      {
+        "id": "bbb-2160p/case055",
+        "path": "hd_anime/bbb-2160p/case055",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          708,
+          710,
+          712
+        ]
+      },
+      {
+        "id": "bbb-2160p/case056",
+        "path": "hd_anime/bbb-2160p/case056",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          709,
+          712,
+          715
+        ]
+      },
+      {
+        "id": "bbb-2160p/case057",
+        "path": "hd_anime/bbb-2160p/case057",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          713,
+          714,
+          715
+        ]
+      },
+      {
+        "id": "bbb-2160p/case058",
+        "path": "hd_anime/bbb-2160p/case058",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          714,
+          716,
+          718
+        ]
+      },
+      {
+        "id": "bbb-2160p/case059",
+        "path": "hd_anime/bbb-2160p/case059",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          715,
+          718,
+          721
+        ]
+      },
+      {
+        "id": "bbb-2160p/case060",
+        "path": "hd_anime/bbb-2160p/case060",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          719,
+          720,
+          721
+        ]
+      },
+      {
+        "id": "bbb-2160p/case061",
+        "path": "hd_anime/bbb-2160p/case061",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          720,
+          722,
+          724
+        ]
+      },
+      {
+        "id": "bbb-2160p/case062",
+        "path": "hd_anime/bbb-2160p/case062",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          721,
+          724,
+          727
+        ]
+      },
+      {
+        "id": "bbb-2160p/case063",
+        "path": "hd_anime/bbb-2160p/case063",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "indices": [
+          725,
+          726,
+          727
+        ]
+      }
+    ]
+  }
+}

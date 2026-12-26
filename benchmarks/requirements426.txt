@@ -1,0 +1,7 @@
+numpy==1.26.4
+Pillow==11.3.0
+pyarrow==25.0.1
+opencv-python-headless==4.10.0.84
+lpips==0.1.4
+requests>=2.31,<3
+imageio-ffmpeg==0.6.0

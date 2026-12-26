@@ -12,66 +12,55 @@ Thanks to [SVFI team](https://github.com/Justin62628/Squirrel-RIFE) to support m
 ## Frame Interpolation
 2024.08 - We find that 4.24+ is quite suitable for post-processing of [some diffusion model generated videos](https://drive.google.com/drive/folders/1hSzUn10Era3JCaVz0Z5Eg4wT9R6eJ9U9?usp=sharing).
 
-### Trained models
+### Models and sampled performance
 
-The model downloads below use this project's MIT license. Standard and lite variants are listed separately; lite uses a lower-cost architecture, which does not establish a measured speedup. The existing recommendation remains **4.25 standard** for most scenes.
-
-| Version | Variant | Release | Downloads | Notes |
-|---|---|---|---|---|
-| 4.26 | Standard | 2024.09.21 | [Google Drive](https://drive.google.com/file/d/1gViYvvQrtETBgU1w8axZSsr7YUuw31uy/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1EZsG3IFO8C1e2uRVb_Npgg?pwd=smw8) | — |
-| 4.25 | Standard | 2024.09.19 | [Google Drive](https://drive.google.com/file/d/1ZKjcbmt1hypiFprJPIKW0Tt0lr_2i7bg/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1rpUX5uawusz2uwEdXtjRbw?pwd=mo6k) | README default recommendation; more flow blocks. |
-| 4.25 | Lite | 2024.10.20 | [Google Drive](https://drive.google.com/file/d/1zlKblGuKNatulJNFf5jdB-emp9AqGK05/view?usp=share_link) | Measured performance pending. |
-| 4.22 | Standard | 2024.08.08 | [Google Drive](https://drive.google.com/file/d/1qh2DSA9a1eZUTtZG9U9RQKO7N7OaUJ0_/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1EA5BIHqOu35Rj4meg00G4g?pwd=hwym) | — |
-| 4.22 | Lite | — | [Google Drive](https://drive.google.com/file/d/1Smy6gY7BkS_RzCjPCbMEy-TsX8Ma5B0R/view?usp=sharing) | Measured performance pending. |
-| 4.21 | Standard | 2024.08.04 | [Google Drive](https://drive.google.com/file/d/1l5u6G8vEkPAT7cYYWwzB6OG8vwBYrxiS/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1TMjRFOwdLgsShKdGbTKW_g?pwd=4q6d) | — |
-| 4.20 | Standard | 2024.07.24 | [Google Drive](https://drive.google.com/file/d/11n3YR7-qCRZm9RDdwtqOTsgCJUHPuexA/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1v0b7ZTSj_VvLOfW-hQ_NZQ?pwd=ykkv) | — |
-| 4.18 | Standard | 2024.07.03 | [Google Drive](https://drive.google.com/file/d/1octn-UVuEjXa_HlsIUbNeLTTvYCKbC_s/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1fqtxJyXSgUx-gE3rieuKxg?pwd=udr1) | — |
-| 4.17 | Standard | 2024.05.24 | [Google Drive](https://drive.google.com/file/d/1962p_lEWo_kLTEynarNaRYRNVdaiQG2k/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1bMzTYoJKZXsoxuSBmzj6VQ?pwd=as37) | Adds FILM gram loss. |
-| 4.17 | Lite | — | [Google Drive](https://drive.google.com/file/d/1e9Qb4rm20UAsO7h9VILDwrpvTSHWWW8b/view?usp=share_link) | Measured performance pending. |
-| 4.15 | Standard | 2024.03.11 | [Google Drive](https://drive.google.com/file/d/1xlem7cfKoMaiLzjoeum8KIQTYO-9iqG5/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1IGNIX7JXGUwI_tfoafYHqA?pwd=bg0b) | — |
-| 4.15 | Lite | — | [Google Drive](https://drive.google.com/file/d/1BoOF-qSEnTPDjpKG1sBTa6k7Sv5_-k7z/view?usp=sharing) | Measured performance pending. |
-| 4.14 | Standard | 2024.01.08 | [Google Drive](https://drive.google.com/file/d/1BjuEY7CHZv1wzmwXSQP9ZTj0mLWu_4xy/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1d-W64lRsJTqNsgWoXYiaWQ?pwd=xawa) | — |
-| 4.14 | Lite | — | [Google Drive](https://drive.google.com/file/d/1eULia_onOtRXHMAW9VeDL8N2_7z8J1ba/view?usp=share_link) | Measured performance pending. |
-| 4.9.2 | Standard | 2023.11.01 | [Google Drive](https://drive.google.com/file/d/1UssCvbL8N-ty0xIKM5G5ZTEgp9o4w3hp/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/18cbx3EP4HWgSa1vkcXvvyw?pwd=swr9) | — |
-| 4.3 | Standard | 2022.8.17 | [Google Drive](https://drive.google.com/file/d/1xrNofTGMHdt9sQv7-EOG0EChl8hZW_cU/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/12AUAeZLZf5E1_Zx6WkS3xw?pwd=q83a) | — |
-| 3.8 | Standard | 2021.6.17 | [Google Drive](https://drive.google.com/file/d/1O5KfS3KzZCY3imeCr2LCsntLhutKuAqj/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1X-jpWBZWe-IQBoNAsxo2mA?pwd=kxr3) | — |
-| 3.1 | Standard | 2021.5.17 | [Google Drive](https://drive.google.com/file/d/1xn4R3TQyFhtMXN2pa3lRB8cd4E1zckQe/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1W4p_Ni04HLI_jTy45sVodA?pwd=64bz) | — |
-
-[Older versions](https://github.com/megvii-research/ECCV2022-RIFE/issues/41)
-
-### Sampled performance — in progress
+Model downloads use this project's MIT license. **4.25 standard** remains the
+existing default recommendation; lite uses a lower-cost architecture.
 
 Each model has one row. Vimeo (448×256), native 4K (3840×2160) and
 ATD community (960×540) each use the same **64 cases** for every model.
 Mean LPIPS is the arithmetic mean of the three domain scores. Mean latency
-is the average of all 192 timed model forwards, excluding weight loading and
-LPIPS after two warmup calls. An overall mean is filled only when all three
+is the average of all 192 timed model forwards after two warmup calls, excluding weight loading, input
+preparation and LPIPS. An overall mean is filled only when all three
 domains are complete. Current settings: **scale=1, FP32, CPU, four threads**.
 
-| Model | Vimeo LPIPS (64) ↓ | 4K LPIPS (64) ↓ | ATD LPIPS (64) ↓ | Mean LPIPS ↓ | Mean latency (ms) ↓ |
+| Model / download | Vimeo LPIPS (64) ↓ | 4K LPIPS (64) ↓ | ATD LPIPS (64) ↓ | Mean LPIPS ↓ | Mean latency (ms) ↓ |
 |---|---:|---:|---:|---:|---:|
-| 4.26 standard | 0.016732 | Pending | 0.041108 | Pending | Pending |
-| 4.25 standard | 0.016817 | Pending | 0.041482 | Pending | Pending |
-| 4.25 lite | Pending | Pending | Pending | Pending | Pending |
-| 4.22 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.22 lite | Pending | Pending | Pending | Pending | Pending |
-| 4.21 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.20 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.18 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.17 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.17 lite | Pending | Pending | Pending | Pending | Pending |
-| 4.15 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.15 lite | Pending | Pending | Pending | Pending | Pending |
-| 4.14 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.14 lite | Pending | Pending | Pending | Pending | Pending |
-| 4.9.2 standard | Pending | Pending | Pending | Pending | Pending |
-| 4.3 standard | Pending | Pending | Pending | Pending | Pending |
-| 3.8 standard | Pending | Pending | Pending | Pending | Pending |
-| 3.1 standard | Pending | Pending | Pending | Pending | Pending |
+| 4.26 standard<br>[Google Drive](https://drive.google.com/file/d/1gViYvvQrtETBgU1w8axZSsr7YUuw31uy/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1EZsG3IFO8C1e2uRVb_Npgg?pwd=smw8) | 0.016732 | Pending | 0.041108 | Pending | Pending |
+| 4.25 standard<br>[Google Drive](https://drive.google.com/file/d/1ZKjcbmt1hypiFprJPIKW0Tt0lr_2i7bg/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1rpUX5uawusz2uwEdXtjRbw?pwd=mo6k) | 0.016817 | Pending | 0.041482 | Pending | Pending |
+| 4.25 lite<br>[Google Drive](https://drive.google.com/file/d/1zlKblGuKNatulJNFf5jdB-emp9AqGK05/view?usp=share_link) | Pending | Pending | Pending | Pending | Pending |
+| 4.22 standard<br>[Google Drive](https://drive.google.com/file/d/1qh2DSA9a1eZUTtZG9U9RQKO7N7OaUJ0_/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1EA5BIHqOu35Rj4meg00G4g?pwd=hwym) | Pending | Pending | Pending | Pending | Pending |
+| 4.22 lite<br>[Google Drive](https://drive.google.com/file/d/1Smy6gY7BkS_RzCjPCbMEy-TsX8Ma5B0R/view?usp=sharing) | Pending | Pending | Pending | Pending | Pending |
+| 4.21 standard<br>[Google Drive](https://drive.google.com/file/d/1l5u6G8vEkPAT7cYYWwzB6OG8vwBYrxiS/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1TMjRFOwdLgsShKdGbTKW_g?pwd=4q6d) | Pending | Pending | Pending | Pending | Pending |
+| 4.20 standard<br>[Google Drive](https://drive.google.com/file/d/11n3YR7-qCRZm9RDdwtqOTsgCJUHPuexA/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1v0b7ZTSj_VvLOfW-hQ_NZQ?pwd=ykkv) | Pending | Pending | Pending | Pending | Pending |
+| 4.18 standard<br>[Google Drive](https://drive.google.com/file/d/1octn-UVuEjXa_HlsIUbNeLTTvYCKbC_s/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1fqtxJyXSgUx-gE3rieuKxg?pwd=udr1) | Pending | Pending | Pending | Pending | Pending |
+| 4.17 standard<br>[Google Drive](https://drive.google.com/file/d/1962p_lEWo_kLTEynarNaRYRNVdaiQG2k/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1bMzTYoJKZXsoxuSBmzj6VQ?pwd=as37) | Pending | Pending | Pending | Pending | Pending |
+| 4.17 lite<br>[Google Drive](https://drive.google.com/file/d/1e9Qb4rm20UAsO7h9VILDwrpvTSHWWW8b/view?usp=share_link) | Pending | Pending | Pending | Pending | Pending |
+| 4.15 standard<br>[Google Drive](https://drive.google.com/file/d/1xlem7cfKoMaiLzjoeum8KIQTYO-9iqG5/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1IGNIX7JXGUwI_tfoafYHqA?pwd=bg0b) | Pending | Pending | Pending | Pending | Pending |
+| 4.15 lite<br>[Google Drive](https://drive.google.com/file/d/1BoOF-qSEnTPDjpKG1sBTa6k7Sv5_-k7z/view?usp=sharing) | Pending | Pending | Pending | Pending | Pending |
+| 4.14 standard<br>[Google Drive](https://drive.google.com/file/d/1BjuEY7CHZv1wzmwXSQP9ZTj0mLWu_4xy/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1d-W64lRsJTqNsgWoXYiaWQ?pwd=xawa) | Pending | Pending | Pending | Pending | Pending |
+| 4.14 lite<br>[Google Drive](https://drive.google.com/file/d/1eULia_onOtRXHMAW9VeDL8N2_7z8J1ba/view?usp=share_link) | Pending | Pending | Pending | Pending | Pending |
+| 4.9.2 standard<br>[Google Drive](https://drive.google.com/file/d/1UssCvbL8N-ty0xIKM5G5ZTEgp9o4w3hp/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/18cbx3EP4HWgSa1vkcXvvyw?pwd=swr9) | Pending | Pending | Pending | Pending | Pending |
+| 4.3 standard<br>[Google Drive](https://drive.google.com/file/d/1xrNofTGMHdt9sQv7-EOG0EChl8hZW_cU/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/12AUAeZLZf5E1_Zx6WkS3xw?pwd=q83a) | Pending | Pending | Pending | Pending | Pending |
+| 3.8 standard<br>[Google Drive](https://drive.google.com/file/d/1O5KfS3KzZCY3imeCr2LCsntLhutKuAqj/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1X-jpWBZWe-IQBoNAsxo2mA?pwd=kxr3) | Pending | Pending | Pending | Pending | Pending |
+| 3.1 standard<br>[Google Drive](https://drive.google.com/file/d/1xn4R3TQyFhtMXN2pa3lRB8cd4E1zckQe/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1W4p_Ni04HLI_jTy45sVodA?pwd=64bz) | Pending | Pending | Pending | Pending | Pending |
 
 Pending means not yet measured. ATD uses a community mirror; native 4K
 input preparation is ongoing. [Per-domain mean latency, individual results
 and the existing 1080p samples](docs/model-performance.md).
+
+Reproduce the **4.26** row:
+
+```bash
+bash tools/benchmark_426.sh
+```
+
+Uses Python 3.10–3.11, installs a benchmark environment, downloads the fixed
+model/samples and resumes cached progress. Run the full 192-case CPU benchmark
+on a compute machine with 24 GB RAM available. Results are saved under
+`.benchmark426/results/summary.json`. [Reproduction options](docs/model-performance.md#reproduce426).
+
+[Older versions](https://github.com/megvii-research/ECCV2022-RIFE/issues/41)
 
 ### Installation
 python <= 3.11
