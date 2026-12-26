@@ -22,10 +22,13 @@ displayed. CPU / GPU results stay separate. A batch on one worker compares
 ## Completed domain measurements
 
 Vimeo and ATD measurements below are from the completed shared-worker batch.
+2K measurements use a later CPU worker; per-domain hardware is recorded in the
+linked results metadata.
 
 | Model | Domain | Cases | Mean LPIPS ↓ | Mean CPU latency (ms) |
 |---|---|---:|---:|---:|
 | 4.26 standard | Vimeo 448×256 | 64 | 0.016732 | 247.7 |
+| 4.26 standard | 2K 2560×1440 | 64 | 0.007146 | 7923.8 |
 | 4.26 standard | ATD community 960×540 | 64 | 0.041108 | 1193.8 |
 | 4.25 standard | Vimeo 448×256 | 64 | 0.016817 | 249.5 |
 | 4.25 standard | ATD community 960×540 | 64 | 0.041482 | 1214.2 |
@@ -84,8 +87,8 @@ cached so the same command can continue after an interruption.
 Default settings match the table: scale 1, FP32, CPU with four threads, t=0.5 and two warmup
 calls. `summary.json` contains the three LPIPS scores, their arithmetic mean and
 mean model forward latency. Hardware changes latency; CPU/GPU/library changes
-can also produce small numerical differences. The current full 2K batch is
-still being prepared,so its reference result remains pending.
+can also produce small numerical differences. The 4.26 reference row is complete; the fresh reproduction workflow is still
+being verified.
 
 Requirements: Python 3.10 or 3.11 with venv and a compute machine with 16 GB RAM for
 the full 2K run. FFmpeg is supplied by the pinned `imageio-ffmpeg` package.

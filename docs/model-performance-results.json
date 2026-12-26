@@ -19,6 +19,22 @@
           "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
           "source_group": "runs/rife-model64/table-v1/vimeo/4.26/scale1.0"
         },
+        "2k": {
+          "cases": 64,
+          "LPIPS": 0.0071455242032243405,
+          "mean_latency_ms": 7923.841082054423,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "source_manifest_sha256": "9cbcb322da9d04a33e55791b7f4839b559ece2841809b04f0e1fc104ac668f11",
+          "source_group": "runs/rife-model64/table-v1/2k/4.26/scale1.0"
+        },
         "atd": {
           "cases": 64,
           "LPIPS": 0.04110802662034985,
@@ -36,8 +52,8 @@
           "source_group": "runs/rife-model64/table-v1/atd/4.26/scale1.0"
         }
       },
-      "mean_LPIPS": null,
-      "mean_latency_ms": null
+      "mean_LPIPS": 0.021661867861742696,
+      "mean_latency_ms": 3121.7895732897887
     },
     {
       "model": "4.25 standard",

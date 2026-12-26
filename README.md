@@ -27,7 +27,7 @@ domains are complete. Current settings: **scale=1, FP32, CPU, four threads**.
 
 | Model / download | Vimeo LPIPS (64) ↓ | 2K LPIPS (64) ↓ | ATD LPIPS (64) ↓ | Mean LPIPS ↓ | Mean latency (ms) ↓ |
 |---|---:|---:|---:|---:|---:|
-| 4.26 standard<br>[Google Drive](https://drive.google.com/file/d/1gViYvvQrtETBgU1w8axZSsr7YUuw31uy/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1EZsG3IFO8C1e2uRVb_Npgg?pwd=smw8) | 0.016732 | Pending | 0.041108 | Pending | Pending |
+| 4.26 standard<br>[Google Drive](https://drive.google.com/file/d/1gViYvvQrtETBgU1w8axZSsr7YUuw31uy/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1EZsG3IFO8C1e2uRVb_Npgg?pwd=smw8) | 0.016732 | 0.007146 | 0.041108 | 0.021662 | 3121.8 |
 | 4.25 standard<br>[Google Drive](https://drive.google.com/file/d/1ZKjcbmt1hypiFprJPIKW0Tt0lr_2i7bg/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1rpUX5uawusz2uwEdXtjRbw?pwd=mo6k) | 0.016817 | Pending | 0.041482 | Pending | Pending |
 | 4.25 lite<br>[Google Drive](https://drive.google.com/file/d/1zlKblGuKNatulJNFf5jdB-emp9AqGK05/view?usp=share_link) | Pending | Pending | Pending | Pending | Pending |
 | 4.22 standard<br>[Google Drive](https://drive.google.com/file/d/1qh2DSA9a1eZUTtZG9U9RQKO7N7OaUJ0_/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1EA5BIHqOu35Rj4meg00G4g?pwd=hwym) | Pending | Pending | Pending | Pending | Pending |
@@ -46,8 +46,7 @@ domains are complete. Current settings: **scale=1, FP32, CPU, four threads**.
 | 3.8 standard<br>[Google Drive](https://drive.google.com/file/d/1O5KfS3KzZCY3imeCr2LCsntLhutKuAqj/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1X-jpWBZWe-IQBoNAsxo2mA?pwd=kxr3) | Pending | Pending | Pending | Pending | Pending |
 | 3.1 standard<br>[Google Drive](https://drive.google.com/file/d/1xn4R3TQyFhtMXN2pa3lRB8cd4E1zckQe/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1W4p_Ni04HLI_jTy45sVodA?pwd=64bz) | Pending | Pending | Pending | Pending | Pending |
 
-Pending means not yet measured. ATD uses a community mirror; 2K
-input preparation is ongoing. [Per-domain mean latency, individual results
+Pending means not yet measured. ATD uses a community mirror. [Per-domain mean latency, individual results
 and the existing 1080p samples](docs/model-performance.md).
 
 Reproduce the **4.26** row:
