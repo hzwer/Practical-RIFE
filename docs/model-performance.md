@@ -51,6 +51,12 @@ the linked results metadata.
 | 4.17 lite | Vimeo 448×256 | 64 | 0.019036 | 214.4 |
 | 4.17 lite | Vimeo7 im1/im7→im4 | 64 | 0.003955 | 201.7 |
 | 4.17 lite | ATD community 960×540 | 64 | 0.044394 | 866.0 |
+| 4.15 standard | Vimeo 448×256 | 64 | 0.015897 | 308.0 |
+| 4.15 standard | Vimeo7 im1/im7→im4 | 64 | 0.003630 | 279.2 |
+| 4.15 standard | ATD community 960×540 | 64 | 0.041479 | 1280.3 |
+| 4.15 lite | Vimeo 448×256 | 64 | 0.016940 | 208.1 |
+| 4.15 lite | Vimeo7 im1/im7→im4 | 64 | 0.003637 | 210.9 |
+| 4.15 lite | ATD community 960×540 | 64 | 0.042886 | 892.8 |
 
 Per-domain latency depends on the CPU worker. These timings replace the
 initial measurements from separate workers. Overall three-domain means
