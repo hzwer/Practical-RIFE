@@ -5,7 +5,7 @@
     "vimeo7": "native448x256 actualseptuplets;im1/im7->im4",
     "atd": "native960x540 communitytriplets"
   },
-  "models": "one row per standard/lite checkpoint;all18download entries",
+  "models": "README uses five representative models; complete measurements remain in the results archive",
   "settings": {
     "scale": 1,
     "precision": "FP32",
@@ -18,5 +18,5 @@
   "latency": "mean of192warmedmodel-forwardwalltimes;2warmups;loading,IOandLPIPSexcluded;stateCPUmodel",
   "latency_domain_means": "keptinresultsdetail;displaymeanonly",
   "incomplete": "domainmeanscanbefilledwith64cases;overallmeansblankuntilallthreecomplete",
-  "1080p": "existing64case resultssupplementary,excludedfrommainthree-domainaverages"
+  "supplementary_results": "supplementary-1080p.json"
 }

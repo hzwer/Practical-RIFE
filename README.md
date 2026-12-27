@@ -36,8 +36,7 @@ preparation and LPIPS. Current settings: **scale=1, FP32, CPU, four threads**.
 | 4.18<br>[Google Drive](https://drive.google.com/file/d/1octn-UVuEjXa_HlsIUbNeLTTvYCKbC_s/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1fqtxJyXSgUx-gE3rieuKxg?pwd=udr1) | 0.015085 | 0.003274 | 0.038669 | 0.019009 | 607.7 |
 | 4.3<br>[Google Drive](https://drive.google.com/file/d/1xrNofTGMHdt9sQv7-EOG0EChl8hZW_cU/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/12AUAeZLZf5E1_Zx6WkS3xw?pwd=q83a) | 0.028803 | 0.003788 | 0.046260 | 0.026283 | 329.6 |
 
-ATD uses a community mirror. [Per-domain mean latency, individual results
-and the existing 1080p samples](docs/model-performance.md).
+ATD uses a community mirror. [Protocol, sources and measurement records](docs/model-performance.md).
 
 Reproduce the **4.26** row:
 
@@ -48,7 +47,7 @@ bash tools/benchmark_426.sh
 Uses Python 3.10–3.11, installs a benchmark environment, downloads the fixed
 model/samples and resumes cached progress. Run the full 192-case CPU benchmark
 on a compute machine with 8 GB RAM available. Results are saved under
-`.benchmark426/results/summary.json`. [Reproduction options](docs/model-performance.md#reproduce426).
+`.benchmark426/results/summary.json`. [Reproduction options](docs/model-performance.md#reproduce-426).
 
 ### Installation
 python <= 3.11

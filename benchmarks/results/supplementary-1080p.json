@@ -1,0 +1,15 @@
+{
+  "included_in_README_mean": false,
+  "model": "4.26",
+  "scale": 1,
+  "cases": 64,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "LPIPS": 0.008623267614893848,
+  "mean_CPU_forward_ms": 3644.4307986566855,
+  "source": "BBB Sunflower native1080p short-window triplets",
+  "source_url": "https://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_1080p_60fps_normal.mp4",
+  "license": "CC-BY3.0 Blender Foundation2008 / Janus Kristensen2013"
+}
