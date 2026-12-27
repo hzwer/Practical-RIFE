@@ -9,26 +9,26 @@
   ],
   "completed_case_measurements": 3072,
   "completed_models": [
-    "4.26 standard",
-    "4.25 standard",
+    "4.26",
+    "4.25",
     "4.25 lite",
-    "4.22 standard",
+    "4.22",
     "4.22 lite",
-    "4.21 standard",
-    "4.20 standard",
-    "4.18 standard",
-    "4.17 standard",
+    "4.21",
+    "4.20",
+    "4.18",
+    "4.17",
     "4.17 lite",
-    "4.15 standard",
+    "4.15",
     "4.15 lite",
-    "4.14 standard",
+    "4.14",
     "4.14 lite",
-    "4.9.2 standard",
-    "4.3 standard"
+    "4.9.2",
+    "4.3"
   ],
   "pending_models": [
-    "3.8 standard",
-    "3.1 standard"
+    "3.8",
+    "3.1"
   ],
   "pending_archive_inputs": [
     {

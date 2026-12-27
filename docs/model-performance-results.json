@@ -1,7 +1,7 @@
 {
   "models": [
     {
-      "model": "4.26 standard",
+      "model": "4.26",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -158,7 +158,7 @@
       "mean_latency_ms": 607.738154270919
     },
     {
-      "model": "4.25 standard",
+      "model": "4.25",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -475,7 +475,7 @@
       "mean_latency_ms": 542.3530767050883
     },
     {
-      "model": "4.22 standard",
+      "model": "4.22",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -693,7 +693,7 @@
       "mean_latency_ms": 509.0545163839124
     },
     {
-      "model": "4.21 standard",
+      "model": "4.21",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -931,7 +931,7 @@
       "mean_latency_ms": 736.097001422119
     },
     {
-      "model": "4.20 standard",
+      "model": "4.20",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -1083,7 +1083,7 @@
       "mean_latency_ms": 617.2070439982539
     },
     {
-      "model": "4.18 standard",
+      "model": "4.18",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -1192,7 +1192,7 @@
       "mean_latency_ms": 607.7482252730988
     },
     {
-      "model": "4.17 standard",
+      "model": "4.17",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -1410,7 +1410,7 @@
       "mean_latency_ms": 427.3518142775477
     },
     {
-      "model": "4.15 standard",
+      "model": "4.15",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -1628,7 +1628,7 @@
       "mean_latency_ms": 437.2708905721083
     },
     {
-      "model": "4.14 standard",
+      "model": "4.14",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -1846,7 +1846,7 @@
       "mean_latency_ms": 572.8838417659668
     },
     {
-      "model": "4.9.2 standard",
+      "model": "4.9.2",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -1946,7 +1946,7 @@
       "mean_latency_ms": 505.5826135697619
     },
     {
-      "model": "4.3 standard",
+      "model": "4.3",
       "domains": {
         "vimeo": {
           "cases": 64,
@@ -2256,13 +2256,13 @@
       "mean_latency_ms": 329.6390556303474
     },
     {
-      "model": "3.8 standard",
+      "model": "3.8",
       "domains": {},
       "mean_LPIPS": null,
       "mean_latency_ms": null
     },
     {
-      "model": "3.1 standard",
+      "model": "3.1",
       "domains": {},
       "mean_LPIPS": null,
       "mean_latency_ms": null
