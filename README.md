@@ -17,36 +17,26 @@ Thanks to [SVFI team](https://github.com/Justin62628/Squirrel-RIFE) to support m
 Model downloads use this project's MIT license. **4.25** remains the
 existing default recommendation; lite uses a lower-cost architecture.
 
-Each model has one row. Vimeo (448×256), Vimeo7 (448×256, im1/im7→im4) and
+Five representative models are listed below: 4.26 is the reproduction reference,
+4.25 is the existing recommendation, 4.22 lite is the lightweight option,
+4.18 has the lowest mean LPIPS in this sample, and 4.3 represents an earlier architecture.
+
+Vimeo (448×256), Vimeo7 (448×256, im1/im7→im4) and
 ATD community (960×540) each use the same **64 cases** for every model.
 Vimeo7 predicts frame 4 from frames 1 and 7 of an actual seven-frame sequence.
 Mean LPIPS is the arithmetic mean of the three domain scores. Mean latency
 is the average of all 192 timed model forwards after two warmup calls, excluding weight loading, input
-preparation and LPIPS. An overall mean is filled only when all three
-domains are complete. Current settings: **scale=1, FP32, CPU, four threads**.
+preparation and LPIPS. Current settings: **scale=1, FP32, CPU, four threads**.
 
 | Model / download | Vimeo LPIPS (64) ↓ | Vimeo7 LPIPS (64) ↓ | ATD LPIPS (64) ↓ | Mean LPIPS ↓ | Mean latency (ms) ↓ |
 |---|---:|---:|---:|---:|---:|
 | 4.26<br>[Google Drive](https://drive.google.com/file/d/1gViYvvQrtETBgU1w8axZSsr7YUuw31uy/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1EZsG3IFO8C1e2uRVb_Npgg?pwd=smw8) | 0.016732 | 0.004216 | 0.041108 | 0.020685 | 607.7 |
 | 4.25<br>[Google Drive](https://drive.google.com/file/d/1ZKjcbmt1hypiFprJPIKW0Tt0lr_2i7bg/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1rpUX5uawusz2uwEdXtjRbw?pwd=mo6k) | 0.016817 | 0.004140 | 0.041482 | 0.020813 | 596.4 |
-| 4.25 lite<br>[Google Drive](https://drive.google.com/file/d/1zlKblGuKNatulJNFf5jdB-emp9AqGK05/view?usp=share_link) | 0.020057 | 0.004510 | 0.045074 | 0.023214 | 542.4 |
-| 4.22<br>[Google Drive](https://drive.google.com/file/d/1qh2DSA9a1eZUTtZG9U9RQKO7N7OaUJ0_/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1EA5BIHqOu35Rj4meg00G4g?pwd=hwym) | 0.016182 | 0.003604 | 0.041444 | 0.020410 | 714.3 |
 | 4.22 lite<br>[Google Drive](https://drive.google.com/file/d/1Smy6gY7BkS_RzCjPCbMEy-TsX8Ma5B0R/view?usp=sharing) | 0.017609 | 0.003419 | 0.040134 | 0.020387 | 509.1 |
-| 4.21<br>[Google Drive](https://drive.google.com/file/d/1l5u6G8vEkPAT7cYYWwzB6OG8vwBYrxiS/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1TMjRFOwdLgsShKdGbTKW_g?pwd=4q6d) | 0.015274 | 0.003420 | 0.038567 | 0.019087 | 736.1 |
-| 4.20<br>[Google Drive](https://drive.google.com/file/d/11n3YR7-qCRZm9RDdwtqOTsgCJUHPuexA/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1v0b7ZTSj_VvLOfW-hQ_NZQ?pwd=ykkv) | 0.015637 | 0.003493 | 0.038926 | 0.019352 | 617.2 |
 | 4.18<br>[Google Drive](https://drive.google.com/file/d/1octn-UVuEjXa_HlsIUbNeLTTvYCKbC_s/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1fqtxJyXSgUx-gE3rieuKxg?pwd=udr1) | 0.015085 | 0.003274 | 0.038669 | 0.019009 | 607.7 |
-| 4.17<br>[Google Drive](https://drive.google.com/file/d/1962p_lEWo_kLTEynarNaRYRNVdaiQG2k/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1bMzTYoJKZXsoxuSBmzj6VQ?pwd=as37) | 0.015285 | 0.003252 | 0.039677 | 0.019405 | 593.7 |
-| 4.17 lite<br>[Google Drive](https://drive.google.com/file/d/1e9Qb4rm20UAsO7h9VILDwrpvTSHWWW8b/view?usp=share_link) | 0.019036 | 0.003955 | 0.044394 | 0.022462 | 427.4 |
-| 4.15<br>[Google Drive](https://drive.google.com/file/d/1xlem7cfKoMaiLzjoeum8KIQTYO-9iqG5/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1IGNIX7JXGUwI_tfoafYHqA?pwd=bg0b) | 0.015897 | 0.003630 | 0.041479 | 0.020335 | 622.5 |
-| 4.15 lite<br>[Google Drive](https://drive.google.com/file/d/1BoOF-qSEnTPDjpKG1sBTa6k7Sv5_-k7z/view?usp=sharing) | 0.016940 | 0.003637 | 0.042886 | 0.021154 | 437.3 |
-| 4.14<br>[Google Drive](https://drive.google.com/file/d/1BjuEY7CHZv1wzmwXSQP9ZTj0mLWu_4xy/view?usp=share_link) / [百度网盘](https://pan.baidu.com/s/1d-W64lRsJTqNsgWoXYiaWQ?pwd=xawa) | 0.016402 | 0.003552 | 0.041972 | 0.020642 | 769.3 |
-| 4.14 lite<br>[Google Drive](https://drive.google.com/file/d/1eULia_onOtRXHMAW9VeDL8N2_7z8J1ba/view?usp=share_link) | 0.018500 | 0.003707 | 0.044785 | 0.022331 | 572.9 |
-| 4.9.2<br>[Google Drive](https://drive.google.com/file/d/1UssCvbL8N-ty0xIKM5G5ZTEgp9o4w3hp/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/18cbx3EP4HWgSa1vkcXvvyw?pwd=swr9) | 0.018970 | 0.003636 | 0.045823 | 0.022810 | 505.6 |
 | 4.3<br>[Google Drive](https://drive.google.com/file/d/1xrNofTGMHdt9sQv7-EOG0EChl8hZW_cU/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/12AUAeZLZf5E1_Zx6WkS3xw?pwd=q83a) | 0.028803 | 0.003788 | 0.046260 | 0.026283 | 329.6 |
-| 3.8<br>[Google Drive](https://drive.google.com/file/d/1O5KfS3KzZCY3imeCr2LCsntLhutKuAqj/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1X-jpWBZWe-IQBoNAsxo2mA?pwd=kxr3) | Pending | Pending | Pending | Pending | Pending |
-| 3.1<br>[Google Drive](https://drive.google.com/file/d/1xn4R3TQyFhtMXN2pa3lRB8cd4E1zckQe/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1W4p_Ni04HLI_jTy45sVodA?pwd=64bz) | Pending | Pending | Pending | Pending | Pending |
 
-Pending means not yet measured. ATD uses a community mirror. [Per-domain mean latency, individual results
+ATD uses a community mirror. [Per-domain mean latency, individual results
 and the existing 1080p samples](docs/model-performance.md).
 
 Reproduce the **4.26** row:
@@ -59,8 +49,6 @@ Uses Python 3.10–3.11, installs a benchmark environment, downloads the fixed
 model/samples and resumes cached progress. Run the full 192-case CPU benchmark
 on a compute machine with 8 GB RAM available. Results are saved under
 `.benchmark426/results/summary.json`. [Reproduction options](docs/model-performance.md#reproduce426).
-
-[Older versions](https://github.com/megvii-research/ECCV2022-RIFE/issues/41)
 
 ### Installation
 python <= 3.11
