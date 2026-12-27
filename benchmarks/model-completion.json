@@ -45,5 +45,22 @@
   "input_block": "GoogleDrive connection timeouts;Baidu public share password/file listing succeeded but ZIP download was not obtained via ordinary anonymous access.",
   "original_download_links_preserved": 31,
   "reproduce426": "fresh environment,automatic model/allinputs and192 evaluations passed;576RGBimages exact;maxdomainLPIPSdifference6.4e-8",
-  "published": false
+  "published": false,
+  "README_rows": 7,
+  "comparison_baselines": [
+    {
+      "model": "FFmpeg MCI search16",
+      "cases": 192,
+      "mean_LPIPS": 0.03780404843468924,
+      "mean_latency_ms": 218.5794757970143,
+      "latency_scope": "pair interpolation including subprocess and internalRGB/YUVconversion;onefilterthread"
+    },
+    {
+      "model": "RIFE (paper)",
+      "cases": 192,
+      "mean_LPIPS": 0.03030916370038857,
+      "mean_latency_ms": 692.9539384921858,
+      "latency_scope": "model forward;CPU4FP32"
+    }
+  ]
 }

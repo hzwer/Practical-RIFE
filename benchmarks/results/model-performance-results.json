@@ -2266,6 +2266,182 @@
       "domains": {},
       "mean_LPIPS": null,
       "mean_latency_ms": null
+    },
+    {
+      "model": "FFmpeg MCI search16",
+      "domains": {
+        "vimeo": {
+          "cases": 64,
+          "LPIPS": 0.03524048308463534,
+          "mean_latency_ms": 108.13551425235346,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FFmpeg RGBuint8/YUV444",
+            "threads": 1,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "predictor": {
+            "model": "FFmpeg MCI search16",
+            "configuration": "aobmc,epzs,bilat,mb_size16,search_param16,vsbmc0,scdnone,yuv444p",
+            "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+            "backend_sha256": "b06196bcfbc6d468b6e9037e566d95699c9e87e27a9296b6e0d62a0e8835215c",
+            "precision": "RGBuint8 input/YUV444 internal;notFP32NN"
+          },
+          "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
+          "source_group": "runs/rife-model64/ffmpeg-table/vimeo/ffmpeg-mci/scale1.0",
+          "latency_scope": "two warmups per shape;pair interpolation including FFmpeg subprocess/raw RGB IO/internal YUV conversion;excludes source image loading and LPIPS"
+        },
+        "vimeo7": {
+          "cases": 64,
+          "LPIPS": 0.004706416210723319,
+          "mean_latency_ms": 92.45604585157707,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FFmpeg RGBuint8/YUV444",
+            "threads": 1,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "predictor": {
+            "model": "FFmpeg MCI search16",
+            "configuration": "aobmc,epzs,bilat,mb_size16,search_param16,vsbmc0,scdnone,yuv444p",
+            "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+            "backend_sha256": "b06196bcfbc6d468b6e9037e566d95699c9e87e27a9296b6e0d62a0e8835215c",
+            "precision": "RGBuint8 input/YUV444 internal;notFP32NN"
+          },
+          "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
+          "source_group": "runs/rife-model64/ffmpeg-table/vimeo7/ffmpeg-mci/scale1.0",
+          "latency_scope": "two warmups per shape;pair interpolation including FFmpeg subprocess/raw RGB IO/internal YUV conversion;excludes source image loading and LPIPS"
+        },
+        "atd": {
+          "cases": 64,
+          "LPIPS": 0.07346524600870907,
+          "mean_latency_ms": 455.1468672871124,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FFmpeg RGBuint8/YUV444",
+            "threads": 1,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "predictor": {
+            "model": "FFmpeg MCI search16",
+            "configuration": "aobmc,epzs,bilat,mb_size16,search_param16,vsbmc0,scdnone,yuv444p",
+            "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+            "backend_sha256": "b06196bcfbc6d468b6e9037e566d95699c9e87e27a9296b6e0d62a0e8835215c",
+            "precision": "RGBuint8 input/YUV444 internal;notFP32NN"
+          },
+          "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
+          "source_group": "runs/rife-model64/ffmpeg-table/atd/ffmpeg-mci/scale1.0",
+          "latency_scope": "two warmups per shape;pair interpolation including FFmpeg subprocess/raw RGB IO/internal YUV conversion;excludes source image loading and LPIPS"
+        }
+      },
+      "mean_LPIPS": 0.03780404843468924,
+      "mean_latency_ms": 218.5794757970143
+    },
+    {
+      "model": "RIFE (paper)",
+      "domains": {
+        "vimeo": {
+          "cases": 64,
+          "LPIPS": 0.018411114004265983,
+          "mean_latency_ms": 319.25883013173006,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "predictor": {
+            "model": "rife-paper",
+            "checkpoint": "cache/rife_references/paper/RIFE_train_log/flownet.pkl",
+            "checkpoint_sha256": "2b48d6f7c7c09c109ad50372e9d9dc722a75859dc20e8832a62826ecede35ad3",
+            "state_keys": 190,
+            "strict_state_match": true,
+            "parameters": 10708215,
+            "code_sha256": {
+              "cache/rife_references/source/model/IFNet.py": "2c471c1d69ad8725a5752400ad14d49157039b601cbb781692030a567cc92973",
+              "cache/rife_references/source/model/refine.py": "547c92774aeca3a4a25ca0d061d01bb1115c84a7e475c40f0cc6ebfd759a7580",
+              "cache/rife_references/source/model/warplayer.py": "eed94da2f2e8056fa0ceabed88b87fedf25ec849494991a956b9f2cbad33632c"
+            }
+          },
+          "source_manifest_sha256": "c376988107e18d4e6420f2c180a62ec35bc42dbc937a68d9a7d30013be223784",
+          "source_group": "runs/rife-model64/paper-table/vimeo/rife-paper/scale1.0",
+          "latency_scope": "two warmups thenoneforwardpercase;model-forward walltimeonly;excludesloading,decode,prepare,LPIPS,PNGwrite"
+        },
+        "vimeo7": {
+          "cases": 64,
+          "LPIPS": 0.005175496195288787,
+          "mean_latency_ms": 323.496072756825,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "predictor": {
+            "model": "rife-paper",
+            "checkpoint": "cache/rife_references/paper/RIFE_train_log/flownet.pkl",
+            "checkpoint_sha256": "2b48d6f7c7c09c109ad50372e9d9dc722a75859dc20e8832a62826ecede35ad3",
+            "state_keys": 190,
+            "strict_state_match": true,
+            "parameters": 10708215,
+            "code_sha256": {
+              "cache/rife_references/source/model/IFNet.py": "2c471c1d69ad8725a5752400ad14d49157039b601cbb781692030a567cc92973",
+              "cache/rife_references/source/model/refine.py": "547c92774aeca3a4a25ca0d061d01bb1115c84a7e475c40f0cc6ebfd759a7580",
+              "cache/rife_references/source/model/warplayer.py": "eed94da2f2e8056fa0ceabed88b87fedf25ec849494991a956b9f2cbad33632c"
+            }
+          },
+          "source_manifest_sha256": "6471474a2a81f521f4820daaade182f5164305005b5f67026c5744233f1286da",
+          "source_group": "runs/rife-model64/paper-table/vimeo7/rife-paper/scale1.0",
+          "latency_scope": "two warmups thenoneforwardpercase;model-forward walltimeonly;excludesloading,decode,prepare,LPIPS,PNGwrite"
+        },
+        "atd": {
+          "cases": 64,
+          "LPIPS": 0.06734088090161094,
+          "mean_latency_ms": 1436.1069125880022,
+          "runtime": {
+            "CPU_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+            "device": "CPU",
+            "precision": "FP32",
+            "threads": 4,
+            "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+            "torch": "2.1.0+cu121",
+            "opencv": "4.12.0"
+          },
+          "predictor": {
+            "model": "rife-paper",
+            "checkpoint": "cache/rife_references/paper/RIFE_train_log/flownet.pkl",
+            "checkpoint_sha256": "2b48d6f7c7c09c109ad50372e9d9dc722a75859dc20e8832a62826ecede35ad3",
+            "state_keys": 190,
+            "strict_state_match": true,
+            "parameters": 10708215,
+            "code_sha256": {
+              "cache/rife_references/source/model/IFNet.py": "2c471c1d69ad8725a5752400ad14d49157039b601cbb781692030a567cc92973",
+              "cache/rife_references/source/model/refine.py": "547c92774aeca3a4a25ca0d061d01bb1115c84a7e475c40f0cc6ebfd759a7580",
+              "cache/rife_references/source/model/warplayer.py": "eed94da2f2e8056fa0ceabed88b87fedf25ec849494991a956b9f2cbad33632c"
+            }
+          },
+          "source_manifest_sha256": "3b410a07c7d125e56594017e8756744e08c4e7d4a57193dd9cf67137fbc62388",
+          "source_group": "runs/rife-model64/paper-table/atd/rife-paper/scale1.0",
+          "latency_scope": "two warmups thenoneforwardpercase;model-forward walltimeonly;excludesloading,decode,prepare,LPIPS,PNGwrite"
+        }
+      },
+      "mean_LPIPS": 0.03030916370038857,
+      "mean_latency_ms": 692.9539384921858
     }
   ],
   "settings": {

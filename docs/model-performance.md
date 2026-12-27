@@ -1,7 +1,8 @@
 # Benchmark protocol and reproduction
 
 The [README model table](../README.md#models-and-sampled-performance) reports
-five representative models. Each model uses the same 64 cases per domain.
+five representative models, plus FFmpeg MCI search16 and the original paper
+RIFE as baselines. Each method uses the same 64 cases per domain.
 
 ## Protocol
 
@@ -20,6 +21,14 @@ Mean LPIPS is the arithmetic mean of the three domain scores. Mean latency
 covers 192 model forwards after two warmups per input shape; it excludes
 weight loading, input preparation, LPIPS and file writing. Latency depends
 on hardware and libraries; CPU and GPU timings should be compared separately.
+FFmpeg uses AOBMC/EPZS, bilateral estimation, 16-pixel blocks and search range 16,
+with YUV444 processing and one filter thread. Its pair latency includes process
+startup and internal RGB/YUV conversion; neural timings cover model forwards.
+The paper RIFE uses the author's checkpoint and original three-stage model with
+its context/refinement network; it is distinct from Practical-RIFE versions.
+Both baselines were measured on all 192 current inputs; older 128-case results
+are excluded. The author's paper checkpoint loaded strictly. Its cached original
+inference source hashes are recorded; the source commit was not resolved.
 
 These are fixed sampled comparisons. Vimeo and Vimeo7 use different selections;
 Vimeo7 and ATD are community mirrors whose equivalence to the official test

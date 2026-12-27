@@ -17,7 +17,7 @@ Thanks to [SVFI team](https://github.com/Justin62628/Squirrel-RIFE) to support m
 Model downloads use this project's MIT license. **4.25** remains the
 existing default recommendation; lite uses a lower-cost architecture.
 
-Five representative models are listed below: 4.26 is the reproduction reference,
+Five representative models and two comparison baselines are listed below: 4.26 is the reproduction reference,
 4.25 is the existing recommendation, 4.22 lite is the lightweight option,
 4.18 has the lowest mean LPIPS in this sample, and 4.3 represents an earlier architecture.
 
@@ -26,7 +26,9 @@ ATD community (960×540) each use the same **64 cases** for every model.
 Vimeo7 predicts frame 4 from frames 1 and 7 of an actual seven-frame sequence.
 Mean LPIPS is the arithmetic mean of the three domain scores. Mean latency
 is the average of all 192 timed model forwards after two warmup calls, excluding weight loading, input
-preparation and LPIPS. Current settings: **scale=1, FP32, CPU, four threads**.
+preparation and LPIPS. Neural models use **scale=1, FP32, CPU, four threads**.
+FFmpeg MCI uses AOBMC/EPZS with search16 and one filter thread; its latency
+includes the per-pair subprocess and internal RGB/YUV conversion.
 
 | Model / download | Vimeo LPIPS (64) ↓ | Vimeo7 LPIPS (64) ↓ | ATD LPIPS (64) ↓ | Mean LPIPS ↓ | Mean latency (ms) ↓ |
 |---|---:|---:|---:|---:|---:|
@@ -35,6 +37,8 @@ preparation and LPIPS. Current settings: **scale=1, FP32, CPU, four threads**.
 | 4.22 lite<br>[Google Drive](https://drive.google.com/file/d/1Smy6gY7BkS_RzCjPCbMEy-TsX8Ma5B0R/view?usp=sharing) | 0.017609 | 0.003419 | 0.040134 | 0.020387 | 509.1 |
 | 4.18<br>[Google Drive](https://drive.google.com/file/d/1octn-UVuEjXa_HlsIUbNeLTTvYCKbC_s/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/1fqtxJyXSgUx-gE3rieuKxg?pwd=udr1) | 0.015085 | 0.003274 | 0.038669 | 0.019009 | 607.7 |
 | 4.3<br>[Google Drive](https://drive.google.com/file/d/1xrNofTGMHdt9sQv7-EOG0EChl8hZW_cU/view?usp=sharing) / [百度网盘](https://pan.baidu.com/s/12AUAeZLZf5E1_Zx6WkS3xw?pwd=q83a) | 0.028803 | 0.003788 | 0.046260 | 0.026283 | 329.6 |
+| FFmpeg MCI search16<br>[FFmpeg](https://ffmpeg.org/) | 0.035240 | 0.004706 | 0.073465 | 0.037804 | 218.6 |
+| RIFE (paper)<br>[Author weights](https://huggingface.co/hzwer/RIFE/tree/01fdc7e97404120c243c3ea7b427046e5dc7643e) | 0.018411 | 0.005175 | 0.067341 | 0.030309 | 693.0 |
 
 ATD uses a community mirror. [Protocol, sources and measurement records](docs/model-performance.md).
 
